@@ -12,7 +12,7 @@
 * [Ring Template][]
 
 # Resources
-* [Animating][animating]
+* [Examples][animating]
 * [Idle Behaviors][behaviors]
 * [Companion Properties][properties]
   * [Animation Properties][animation]
