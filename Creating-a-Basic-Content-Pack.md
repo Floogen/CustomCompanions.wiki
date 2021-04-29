@@ -2,9 +2,6 @@ A basic content pack for Custom Companions has support for spawning companions v
 
 It is also the foundation for the [advanced content packs](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack), which support spawning companions through [Json Asset](https://github.com/spacechase0/JsonAssets) created rings.
 
-<br/>
-Template files are available, however it is still suggested to read this to understand what is required of a Custom Companions content pack.
-
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
