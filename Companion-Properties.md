@@ -11,6 +11,7 @@ Property | Required | Description | Default
 `MaxDistanceBeforeTeleport` | `false` | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `IdleBehavior` | `false` | [`Nothing`, `Hover`, `Wander`, `Jumper`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `Nothing`
+`Colors` | `false` | List of colors to overlay on the sprite. One is picked at random when spawned.<br>See [Colors](). | `N/A`
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
