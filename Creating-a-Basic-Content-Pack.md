@@ -18,7 +18,9 @@ This basic content pack enables map-based creature spawning. You can see by the 
 
 &nbsp;
 # First Steps
-The first step to making your content pack is to create a `manifest.json` file. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [template manifest.json]() as a reference.
+The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[CC] Example Pack`.
+
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [template manifest.json]() as a reference.
 
 
 It is important to note that the file must contain the following for it to be a content pack by Custom Companions:
@@ -32,7 +34,8 @@ It is important to note that the file must contain the following for it to be a 
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Custom Companions [found here]().
 
 &nbsp;
-# Creating the Companions
+# Creating a Companion
+
 
 &nbsp;
 # TL;DR Edition
