@@ -149,3 +149,6 @@ As such, these properties are broken down into their own sections:
 * [Sounds](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties)
 
 # Next Step
+If you'd like your newly created companions to follow your player, you'll need to implement an [advanced content pack](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack).
+
+If you're looking to spawn the companions through a map tile, then you'll want to [look here](https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile).
