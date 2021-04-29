@@ -13,8 +13,6 @@ A basic Custom Companion content pack consists of the following structure:
     │   └── ExampleCompanionUsingGameAsset
     │       └── companion.json
     │
-    └── Objects
-        └── ExampleRing
-            ├── object.json
-            └── object.png
+    └── ...
 ```
+
