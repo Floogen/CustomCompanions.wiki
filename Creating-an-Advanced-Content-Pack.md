@@ -21,3 +21,7 @@ An advanced Custom Companions content pack consists of the following structure:
         ├── object.json
         └── object.png
 ```
+
+You'll notice the only difference between the basic and advanced content pack is that the latter contains an Objects folder, which is required by Json Assets.
+
+# Creating Rings
