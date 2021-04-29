@@ -3,6 +3,7 @@ Property |  | Description
 `Name` | **Required** | Mame of the companion (Must not contain spaces)
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking has collides with objects, Flying does not)
 `EnableFarmerCollision` | **Optional** | Set `true` to enable collision with players (**Only works with map-based spawns**)
+`TravelSpeed` | **Optional** | Speed at which the companion travels (6 is default farmer speed)
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
 `TileSheetPath` | **Optional** <sup>[1](#tileSheetPath)</sup> | Height of each frame / tile in pixels
