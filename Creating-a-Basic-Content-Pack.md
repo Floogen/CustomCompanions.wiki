@@ -74,7 +74,7 @@ Property |  | Description
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
 `TileSheetPath` | **Optional**<sup>[1](#tileSheets)</sup> | Height of each frame / tile in pixels
 
-1.<a name="tileSheets"></a>
+1.<a name="tileSheets">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`)</a>
 
 ### Basic example
 This is a simple `companion.json`, which adds a flying Bat (using existing game assets) as a **Flying** companion.
