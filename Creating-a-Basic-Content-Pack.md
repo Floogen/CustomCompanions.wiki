@@ -117,7 +117,7 @@ This is a simple `companion.json`, which adds a silent flying Bat (using existin
 ### Using custom sprites
 You'll notice the folder `ExampleCompanionUsingGameAsset` doesn't contain a `companion.png`. This is (as the name suggests) due to the `companion.json` utilizing the `TileSheetPath` property, which accesses existing game assets.
 
-If you want to utilize your own sprite assets, you'll need to add a `companion.png` file, like so.
+If you want to utilize your own sprite assets, you'll need to add a `companion.png` file, like so:
 ```
 .
 └── Companions
