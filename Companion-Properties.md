@@ -44,7 +44,7 @@ There are a few important things to note:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `StartingFrame` | `true` <sup>[1](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
-`NumberOfFrames` | `true` <sup>[1](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
+`NumberOfFrames` | `true` <sup>[1](#frameValues)</sup> | Number of frames to play (including the `StartingFrame`) in sequential order | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
 `ManualFrames` | `false` | See [ManualFrames]() | `N/A`
 `IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation]() | `N/A`
@@ -88,6 +88,32 @@ Directional Example:
   "StartingFrame": 4,
   "NumberOfFrames": 4,
   "Duration": 100
+}
+```
+
+### ManualFrames
+
+## IdleAnimation
+`IdleAnimation` is an optional object that can be added under any Animation object (`UniformAnimation`, `UpAnimation`, etc.) to add animations that will play when the companion is not moving.
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`StartingFrame` | `true` | Index of the first frame for this animation | `N/A`
+`NumberOfFrames` | `true` | Number of frames to play (including the `StartingFrame`) in sequential order | `N/A`
+`Duration` | `true` | Duration of each frame in milliseconds | `N/A`
+
+`UniformAnimation` (with `IdleAnimation`) Example:
+```jsonc
+"UniformAnimation": {
+  "StartingFrame": 8, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+  "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
+  "Duration": 50, // Duration of each frame in milliseconds
+
+  // This is the animation that plays when the companion is not moving
+  "IdleAnimation": {
+    "StartingFrame": 16,
+    "NumberOfFrames": 2,
+    "Duration": 500
+  }
 }
 ```
 
