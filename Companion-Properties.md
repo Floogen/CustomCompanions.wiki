@@ -18,10 +18,13 @@ Property | Required | Description | Default
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
-`UniformAnimation` | `true`<sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction | `N/A`
-`StartingFrame` | `true`<sup>[3](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
-`NumberOfFrames` | `true`<sup>[3](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
-`Duration` | `true`<sup>[3](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
+`UniformAnimation` | `true`<sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
+`UpAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving upwards.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
+`DownAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving downwards.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
+`LeftAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving left.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
+`RightAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving right.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
+
+
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
@@ -30,3 +33,4 @@ Property | Required | Description | Default
 5. <a name="offsetX">Negative values will spawn to left of player, positive will spawn to right of player.</a>
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
 7. <a name="ignoreDistance">If set to `-1`, it will be treated as no limit.</a>
+8. <a name="directionalAnimation">Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
