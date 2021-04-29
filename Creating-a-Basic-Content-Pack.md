@@ -13,3 +13,5 @@ A basic Custom Companions content pack consists of the following structure:
         └── companion.json
 ```
 
+
+
