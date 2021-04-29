@@ -63,7 +63,7 @@ The following properties are required on each `object.json` you add to a Custom 
 Property | Description
 ------------ | -------------
 `Name` | Should follow this format: `"AuthorName.Rings.ExampleRing"`
-`Companions` | See [Companions]()
+`Companions` | See [Companions](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack#linking-companions-to-rings)
 `Category` | **Must be `"Ring"`**
 `Recipe` | **Must be `"null"`**
 
@@ -78,8 +78,6 @@ To link the custom companions with the content pack to a Json Asset ring, you ne
   }
 }
 ```
-
-The `Companions` property takes a list of key-value pairs consisting of the `"Name"` property from `companion.json` and the property `"NumberToSummon"`.
 
 ## Multiple companions to one ring
 You can have many custom companions associated to a single ring. Each time the player equips it, the framework will pick one randomly to spawn.
