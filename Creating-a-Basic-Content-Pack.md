@@ -85,7 +85,7 @@ Property |  | Description | Default
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
-`TileSheetPath` | **Optional** <sup>[1](#tileSheetPath)</sup> | Height of each frame / tile in pixels | 
+`TileSheetPath` | **Optional** <sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
 `UniformAnimation` | **Required** <sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction | `N/A`
 `StartingFrame` | **Required** <sup>[3](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
 `NumberOfFrames` | **Required** <sup>[3](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
