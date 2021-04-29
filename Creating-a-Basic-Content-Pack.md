@@ -65,9 +65,9 @@ For example:
         └── companion.json
 ```
 
-The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional.
+The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional. A full list of properties available can be [found here](), with full details on what each one does. 
 
-A full list of properties available for `companion.json` can be [found here](). A basic example can be seen below, which adds a flying Bat from Stardew Valley as **Flying** companion.
+A basic example (with no optional parameters) can be seen below, which adds a flying Bat from Stardew Valley as **Flying** companion.
 
 ```jsonc
 {
