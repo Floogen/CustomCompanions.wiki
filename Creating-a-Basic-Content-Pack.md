@@ -13,18 +13,16 @@ A basic Custom Companions content pack consists of the following structure:
         └── companion.json
 ```
 
-This basic content pack enables map-based creature spawning.
-
 **Note:** You can see by the sub-folder names `ExampleCompanionUsingCustomAsset` and `ExampleCompanionUsingGameAsset` that the former uses a custom asset (via `companion.png`) and the latter uses existing game assets (specified in `companion.json`).
 
+<br/><br/>
 If this is your first time creating a content pack ever, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
 
-&nbsp;
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[CC] Example Pack`.
 
 After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [template manifest.json]() as a reference.
-
+<br/><br/><br/>
 It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Custom Companions:
 ```json
 "ContentPackFor": {
@@ -67,17 +65,28 @@ For example:
 
 The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional. A full list of properties available can be [found here](), with full details on what each one does. 
 
-A basic example (with no optional parameters) can be seen below, which adds a flying Bat from Stardew Valley as **Flying** companion.
+Here's a brief overview of the required properties for a bare minimum `companion.json`:
+Property |  | Description
+------------ | ------------- | -------------
+`Name` | **Required** | Mame of the companion (Must not contain spaces)
+`Type` | **Required** | `"Walking"` or `"Flying"` (Walking has collision with objects, Flying has no collision)
+`FrameSizeWidth` | **Required** | Width of each frame / tile in pixels
+`FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
+`TileSheetPath` | **Optional**<sup>[1](#tileSheets)</sup> | Height of each frame / tile in pixels
+
+1.<a name="tileSheets"></a>
+
+### Basic example
+This is a simple `companion.json`, which adds a flying Bat (using existing game assets) as a **Flying** companion.
 
 ```jsonc
 {
   "Name": "ExampleCompanionUsingGameAsset",
   "Type": "Flying", // Can either be Walking or Flying | Walking has collision with objects, Flying has no collision
-  "TravelSpeed": 6, // Speed at which the companion follows the player | Note: 6 is default farmer speed
 
   "FrameSizeWidth": 16, // Width of each frame / tile in pixels | Default is 16
   "FrameSizeHeight": 32, // Height of each frame / tile in pixels | Default is 16
-  "TileSheetPath": "Characters\\Monsters\\Bat", // Optional parameter, but needed if creating a companion with an existing in-game sprite (e.g. Animals\\Rabbit)
+  "TileSheetPath": "Characters\\Monsters\\Bat", // Optional parameter, but required if creating a companion with an existing in-game sprite (e.g. Animals\\Rabbit)
 
   // UniformAnimation is the default moving animation played if none of the directional animations are provided (e.g. UpAnimation, LeftAnimation, etc.)
   "UniformAnimation": { // Note: This animation will be ignored if any of the directional animations are included in this JSON
