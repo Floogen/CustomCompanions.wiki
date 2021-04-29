@@ -20,7 +20,7 @@ You can also use [Content Patcher](https://github.com/Pathoschild/StardewMods/bl
                "Position": { "X": 72, "Y": 15 },
                "Layer": "Back",
                "SetProperties": {
-                  "CustomCompanions": "ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion"
+                  "CustomCompanions": "Spawn 1 ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion"
                }
             }
          ]
