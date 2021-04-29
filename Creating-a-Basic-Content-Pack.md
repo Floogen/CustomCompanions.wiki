@@ -137,7 +137,7 @@ Custom Companions has several advanced properties that can be used to modify the
 As such, these properties are broken down into their own sections:
 * [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating)
 * [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)
-* [Light & Sound](https://github.com/Floogen/CustomCompanions/wiki/Light-&-Sound)
+* [Light & Sounds](https://github.com/Floogen/CustomCompanions/wiki/Light-&-Sounds)
 
 # TL;DR Edition
 1. Create a parent folder with content pack's name.
