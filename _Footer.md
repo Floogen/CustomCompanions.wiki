@@ -1,1 +1,1 @@
-Next: [Creating a Basic Content Pack](https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack)
+[Return to Home](https://github.com/Floogen/CustomCompanions/wiki)
