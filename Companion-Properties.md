@@ -9,7 +9,7 @@ Property |  | Description | Default
 `SpawnOffsetY` | **Optional** | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
 `MaxIdleDistance` | **Optional** | Determines how far away the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
 `MaxDistanceBeforeTeleport` | **Optional** | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
-`InspectionDialogue` | **Optional** | Displays the given string when interacting with a map-based spawn | 
+`InspectionDialogue` | **Optional** | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | **Optional**<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
