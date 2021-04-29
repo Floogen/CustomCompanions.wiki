@@ -89,7 +89,7 @@ Example:
       "SoundName": "croak",
       "WhenToPlay": "Idle",
       "TimeBetweenSound": 1000,
-      "ChanceOfPlaying": 0
+      "ChanceOfPlaying": 0.3
     }
 ]
 ```
