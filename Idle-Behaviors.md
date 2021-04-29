@@ -45,3 +45,40 @@ Property | Argument Name | Argument Order
   }
 }
 ```
+
+`JUMPER` Example:
+```jsonc
+{
+  "Name": "ExampleWalkingCustomCharacter",
+  "Type": "Walking",
+  "TravelSpeed": 4,
+  "SpawnOffsetX": 0, 
+  "SpawnOffsetY": 0,
+  "IdleBehavior": "Jumper", 
+
+  "FrameSizeWidth": 16,
+  "FrameSizeHeight": 32,
+  "TileSheetPath": "Characters\\Penny", 
+
+  "UniformAnimation": {
+    "ManualFrames": [
+      {
+        "Frame": 0,
+        "Duration": 100
+      },
+      {
+        "Frame": 4,
+        "Duration": 100
+      },
+      {
+        "Frame": 8,
+        "Duration": 100
+      },
+      {
+        "Frame": 12,
+        "Duration": 100
+      }
+    ]
+  }
+}
+```
