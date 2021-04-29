@@ -74,7 +74,7 @@ Example:
 The Sounds property accepts a list of Sound objects, which themselves contains several parameters.
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`SoundName` | `true` | Name of in-game sound (see the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0R c9BwQsj3h6sjyo/edit#gid=239695361))  | `N/A`
+`SoundName` | `true` | Name of in-game sound (see the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0Rc9BwQsj3h6sjyo/edit#gid=239695361))  | `N/A`
 `WhenToPlay`<sup>[1](#whenToPlay)</sup> | `true` | [`Always`, `Idle`, `Moving`] Determines when to play the sound | `N/A`
 `TimeBetweenSound` | `true` | Minimum amount of milliseconds to wait between playing the sound | `0`
 `ChanceOfPlaying`<sup>[2](#chanceToPlay)</sup> | `false` | Gives the sound a random chance to play after `TimeBetweenSound`. Accepts decimals | `1`
