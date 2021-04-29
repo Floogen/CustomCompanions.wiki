@@ -63,6 +63,11 @@ The following properties are required on each `object.json` you add to a Custom 
 Property | Description
 ------------ | -------------
 `Name` | Should follow this format: `"AuthorName.Rings.ExampleRing"`
+'Companions' | See [Companions]()
+'Description' | Fill this however you'd like
+'Category' | **Must be `"Ring"`**
+'Recipe' | **Must be `"null"`**
 
+Any of the other properties available through Json Assets are entirely up to you. In the example above, we set the `PurchaseFrom` to `"HatMouse"`, however you could change that any valid value you'd like.
 
 # Linking Companions to Rings
