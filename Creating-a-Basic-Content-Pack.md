@@ -1,5 +1,5 @@
 # Overview
-A basic Custom Companion content pack consists of the following structure:
+A basic Custom Companions content pack consists of the following structure:
 ```
 [CC] Example Pack
 ├── manifest.json
