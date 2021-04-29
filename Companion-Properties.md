@@ -96,11 +96,14 @@ Directional Example:
 
 Some things to note:
 * If `StartingFrame` and `ManualFrames` are both given, `ManualFrames` will take priority
+<br/>
 
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` | `true` <sup>[1](#frameValues)</sup> | Index of the frame | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of the frame in milliseconds | `N/A`
+
+<br/>
 
 `UniformAnimation` (with `IdleAnimation` and `ManualFrames`) Example:
 ```jsonc
@@ -157,6 +160,8 @@ Property | Required | Description | Default
 `StartingFrame` | `true` | Index of the first frame for this animation | `N/A`
 `NumberOfFrames` | `true` | Number of frames to play (including the `StartingFrame`) in sequential order | `N/A`
 `Duration` | `true` | Duration of each frame in milliseconds | `N/A`
+
+<br/>
 
 `UniformAnimation` (with `IdleAnimation`) Example:
 ```jsonc
