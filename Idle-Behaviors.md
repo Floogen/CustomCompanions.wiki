@@ -10,6 +10,8 @@ Property | Description
 `WANDER` | Will move around sporadically on the X and Y axis
 `JUMPER` | Will randomly jump around
 
+<br/>
+
 These behaviors can also be tweaked by using `IdleArguments`. The arguments each `IdleBehavior` takes is as follows:
 Property | Idle Argument Values
 ------------ | -------------
