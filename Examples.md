@@ -3,19 +3,22 @@ This pages has several examples of different companions I've put together to sho
 ### Flying Bat (Uses existing game assets)
 ```jsonc
 {
-  "Name": "FlyingCompanion",
-  "Type": "Flying",
-
-  "FrameSizeWidth": 16,
-  "FrameSizeHeight": 32,
-  "TileSheetPath": "Characters\\Monsters\\Bat",
+  "Name": "ExampleBat",
+  "Type": "Flying", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
+  "TravelSpeed": 6, // Speed at which the companion follows the player
+  "SpawnOffsetX": -20, // X offset (from player) of where to spawn | Note: Negative values will spawn to left of player, positive will spawn to right of player
+  "SpawnOffsetY": 0, // Y offset (from player) of where to spawn | Note: Negative values will spawn above player head, positive will spawn below player head
+  "MaxIdleDistance": 512, // Optional parameter, determines how far away (in pixels) the companion can be during idle behavior before traveling back towards anchor
+  "MaxDistanceBeforeTeleport": -1, // Optional parameter, determines how far away a companion can be from a player / spawn point before teleporting back | NOTE: -1 will make it never teleport if it gets too far
+  "IdleBehavior": "Wander", // Optional parameter, determines how the companion acts while idle | Options: [Nothing, Hover, Wander, Jumper]
+  "IdleArguments": [ 5, 5000 ], // Optional parameter, array of values used by IdleBehavior (see docs for details)
 
   "Sounds": [
     {
       "SoundName": "batFlap",
       "WhenToPlay": "Always",
-      "TimeBetweenSound": 1000,
-      "ChanceOfPlaying": 0.8
+      "TimeBetweenSound": 100,
+      "ChanceOfPlaying": 0.7
     },
     {
       "SoundName": "batScreech",
@@ -25,10 +28,22 @@ This pages has several examples of different companions I've put together to sho
     }
   ],
 
+  "FrameSizeWidth": 16,
+  "FrameSizeHeight": 32,
+  "TileSheetPath": "Characters\\Monsters\\Bat",
+
   "UniformAnimation": {
     "StartingFrame": 0,
     "NumberOfFrames": 4,
-    "Duration": 50
+    "Duration": 50,
+
+    // This is the animation that plays when the companion is not moving
+    "IdleAnimation": {
+      "StartingFrame": 0,
+      "NumberOfFrames": 4,
+      "Duration": 100
+    }
   }
 }
+
 ```
