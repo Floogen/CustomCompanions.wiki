@@ -131,13 +131,15 @@ If you want to utilize your own sprite assets, you'll need to add a `companion.p
 
 **Note:** Remove the `TileSheetPath` property if using a custom sprite.
 
-## Animating, Idle Behaviors, Light and Sounds
+## Animating, Idle Behaviors, Colors, Light and Sounds
 Custom Companions has several advanced properties that can be used to modify the companion's appearance and idle behavior.
 
 As such, these properties are broken down into their own sections:
 * [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating)
 * [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)
-* [Light & Sounds](https://github.com/Floogen/CustomCompanions/wiki/Light-&-Sounds)
+* [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors-properties)
+* [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties)
+* [Sounds](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties)
 
 # TL;DR Edition
 1. Create a parent folder with content pack's name.
