@@ -25,3 +25,12 @@ An advanced Custom Companions content pack consists of the following structure:
 You'll notice the only difference between the basic and advanced content pack is that the latter contains an Objects folder, which is required by Json Assets.
 
 # Creating Rings
+It is recommended to read over [Json Asset's documentation](https://github.com/spacechase0/JsonAssets#objects) for creating an object. This section will contain a brief overview on how to add a ring (object) to a Custom Companions content pack.
+
+Under the content pack's main folder, besides the `Companion` folder, create an `Object` folder.
+```
+.
+└── Companions
+│
+└── Objects
+```
