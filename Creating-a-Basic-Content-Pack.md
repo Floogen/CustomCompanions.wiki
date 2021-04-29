@@ -147,3 +147,5 @@ As such, these properties are broken down into their own sections:
 * [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors-properties)
 * [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties)
 * [Sounds](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties)
+
+# Next Step
