@@ -3,7 +3,17 @@ The `IdleBehavior` is an optional property that can define how a companion acts 
 **Note:** Idle is defined as when the companion is not moving towards a player or anchor point. The `MaxIdleDistance` property can be used to change the distance at which the idle behavior will start (from the player / anchor point).
 
 These are the current supported `IdleBehavior` values:
-* `NOTHING`
-* `HOVER`
-* `WANDER`
-* `JUMPER`
+Property | Description
+------------ | -------------
+`NOTHING` | Will stand still during idle (animations will still play)
+`HOVER` | Will move up and down slightly on the Y axis
+`WANDER` | Will move around sporadically on the X and Y axis
+`JUMPER` | Will randomly jump around
+
+These behaviors can also be tweaked by using `IdleArguments`. The arguments each `IdleBehavior` takes is as follows:
+Property | Idle Argument Values
+------------ | -------------
+`NOTHING` | Will stand still during idle (animations will still play)
+`HOVER` | Will move up and down slightly on the Y axis
+`WANDER` | Will move around sporadically on the X and Y axis
+`JUMPER` | Will randomly jump around
