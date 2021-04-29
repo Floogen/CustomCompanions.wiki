@@ -64,7 +64,6 @@ Property | Description
 ------------ | -------------
 `Name` | Should follow this format: `"AuthorName.Rings.ExampleRing"`
 `Companions` | See [Companions]()
-`Description` | Fill this however you'd like
 `Category` | **Must be `"Ring"`**
 `Recipe` | **Must be `"null"`**
 
