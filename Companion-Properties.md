@@ -68,6 +68,7 @@ Example:
     "PulseSpeed": 5000,
     "PulseMinRadius": 1
 }
+```
 
 # Sounds Properties
 The Sounds property accepts a list of Sound objects, which themselves contains several parameters.
@@ -91,3 +92,4 @@ Example:
       "ChanceOfPlaying": 0 // Gives the sound a random chance to play after TimeBetweenSound | Default 1 (e.g. always)
     }
 ]
+```
