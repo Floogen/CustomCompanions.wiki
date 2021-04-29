@@ -46,7 +46,7 @@ Property | Required | Description | Default
 `StartingFrame` | `true` <sup>[1](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
 `NumberOfFrames` | `true` <sup>[1](#frameValues)</sup> | Number of frames to play (including the `StartingFrame`) in sequential order | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
-`ManualFrames` | `false` | See [ManualFrames]() | `N/A`
+`ManualFrames` | `false` | See [ManualFrames](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#manualframes) | `N/A`
 `IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation]() | `N/A`
 
 1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
@@ -92,6 +92,63 @@ Directional Example:
 ```
 
 ### ManualFrames
+`ManualFrames` is an optional object that can be used in place of `StartingFrame`, `NumberOfFrames` and `Duration`. This is useful if the sprite sheet you're referencing does have the animations in a sequential order.
+
+Some things to note:
+* If `StartingFrame` and `ManualFrames` are both given, `ManualFrames` will take priority
+
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Frame` | `true` <sup>[1](#frameValues)</sup> | Index of the frame | `N/A`
+`Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of the frame in milliseconds | `N/A`
+
+`UniformAnimation` (with `IdleAnimation` and `ManualFrames`) Example:
+```jsonc
+"UniformAnimation": {
+  "StartingFrame": 0, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+  "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
+  "Duration": 50, // Duration of each frame in milliseconds
+  "ManualFrames": [
+    {
+      "Frame": 0,
+      "Duration": 100
+    },
+    {
+      "Frame": 1,
+      "Duration": 100
+    },
+    {
+      "Frame": 2,
+      "Duration": 100
+    },
+    {
+      "Frame": 3,
+      "Duration": 100
+    }
+  ],
+
+  // This is the animation that plays when the companion is not moving
+  "IdleAnimation": {
+    "StartingFrame": 0,
+    "NumberOfFrames": 4,
+    "Duration": 100,
+    "ManualFrames": [
+      {
+        "Frame": 0,
+        "Duration": 200
+      },
+      {
+        "Frame": 1,
+        "Duration": 200
+      },
+      {
+        "Frame": 2,
+        "Duration": 200
+      }
+    ]
+  }
+}
+```
 
 ## IdleAnimation
 `IdleAnimation` is an optional object that can be added under any Animation object (`UniformAnimation`, `UpAnimation`, etc.) to add animations that will play when the companion is not moving.
