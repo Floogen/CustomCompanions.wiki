@@ -4,6 +4,7 @@ Property |  | Description | Default
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
 `EnableFarmerCollision` | **Optional** | Set `true` to enable collision with players (**Only works with map-based spawns**) | `false`
 `TravelSpeed` | **Optional** | Speed at which the companion travels | `6`
+`SpawnDirection` | **Optional** | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | **Optional**<sup>[1](#tileSheetPath)</sup> | Height of each frame / tile in pixels | 
