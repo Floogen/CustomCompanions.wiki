@@ -15,6 +15,7 @@
 * [Animating][animating]
 * [Idle Behaviors][behaviors]
 * [Companion Properties][properties]
+  * [Animation Properties][animation]
   * [Color Property][color]
   * [Light Property][light]
   * [Sounds Property][sounds]
@@ -27,6 +28,7 @@
 [smapi]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI
 [animating]: https://github.com/Floogen/CustomCompanions/wiki/Animating
 [behaviors]: https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors
+[animation]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties
 [color]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#color-properties
 [light]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties
 [sounds]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties
