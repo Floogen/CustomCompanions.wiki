@@ -6,7 +6,7 @@ It is also the foundation for the [advanced content packs](https://github.com/Fl
 Template files are available, however it is still suggested to read this to understand what is required of a Custom Companions content pack.
 
 ### TL;DR Edition
-1. Create a parent folder with content pack's name.
+1. Create a parent folder with the content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Companions`, add it under the content pack's main folder.
 4. Create a sub-folder under `Companions` with the name of the creature _with no spaces_.
