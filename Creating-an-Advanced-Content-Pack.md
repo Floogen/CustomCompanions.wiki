@@ -30,7 +30,7 @@ It is recommended to read over [Json Asset's documentation](https://github.com/s
 Under the content pack's main folder, besides the `Companion` folder, create an `Object` folder.
 ```
 .
-└── Companions
+├── Companions
 │
 └── Objects
 ```
