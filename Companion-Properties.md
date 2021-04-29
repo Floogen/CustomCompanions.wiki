@@ -18,7 +18,7 @@ Property | Required | Description | Default
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
-`UniformAnimation` | `true`<sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
+`UniformAnimation` | `true`<sup>[2](#uniformAnimation)</sup> | Animation that is played regardless of the moving direction.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `UpAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving upwards.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `DownAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving downwards.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `LeftAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving left.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
