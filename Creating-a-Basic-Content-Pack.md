@@ -94,7 +94,8 @@ This is a simple `companion.json`, which adds a silent flying Bat (using existin
   "FrameSizeHeight": 32,
   "TileSheetPath": "Characters\\Monsters\\Bat",
 
-  "UniformAnimation": { // Note: This animation will be ignored if any of the directional animations are included in this JSON
+  // Note: This animation will be ignored if any of the directional animations are included in this JSON
+  "UniformAnimation": { 
     "StartingFrame": 0,
     "NumberOfFrames": 4,
     "Duration": 50,
