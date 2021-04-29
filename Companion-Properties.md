@@ -34,3 +34,16 @@ Property | Required | Description | Default
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
 7. <a name="ignoreDistance">If set to `-1`, it will be treated as no limit.</a>
 8. <a name="directionalAnimation">Only required if **not** using `UniformAnimation`. Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
+
+# Color Properties
+The Color property accepts a list of RGBA colors. One is picked at random during the spawning process of the companion.
+
+Example:
+```jsonc
+"Colors": [
+    [ 255, 255, 255, 255 ],
+    [ 255, 198, 0, 255 ],
+    [ 129, 198, 225, 130 ]
+  ]
+```
+
