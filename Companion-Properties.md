@@ -55,13 +55,16 @@ Property | Required | Description | Default
 `Radius` | `true` | Size of the light to give off in tiles. Accepts decimals | `N/A`
 `OffsetX` | `false` | Offset from top left corner of companion | `0`
 `OffsetY` | `false` | Offset from top left corner of companion | `0`
-`PulseSpeed` | `false` | Amount of time in milliseconds to iterate between Radius to PulseMinRadius | `0`
+`PulseSpeed` | `false` | Amount of milliseconds to iterate between Radius to PulseMinRadius | `0`
 `PulseMinRadius` | `false` | Minimum radius to shrink to during pulsing | `0`
 
 Example:
 ```jsonc
-"Colors": [
-    [ 255, 255, 255, 255 ],
-    [ 255, 198, 0, 255 ],
-    [ 129, 198, 225, 130 ]
-  ]
+"Light": {
+    "Color": [ 255, 255, 255, 255 ],
+    "Radius": 2.5,
+    "OffsetX": 8,
+    "OffsetY": 16,
+    "PulseSpeed": 5000,
+    "PulseMinRadius": 1
+  }
