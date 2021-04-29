@@ -26,7 +26,7 @@
 [rings]: https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack#linking-companions-to-rings
 [tile]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile
 [smapi]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI
-[animating]: https://github.com/Floogen/CustomCompanions/wiki/Animating
+[animating]: https://github.com/Floogen/CustomCompanions/wiki/Examples
 [behaviors]: https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors
 [animation]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties
 [color]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#color-properties
