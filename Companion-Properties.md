@@ -50,15 +50,19 @@ Property | Required | Description | Default
 
 1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 
-Example:
+UniformAnimation Example (with IdleAnimation):
 ```jsonc
-"Light": {
-    "Color": [ 255, 255, 255, 255 ],
-    "Radius": 2.5,
-    "OffsetX": 8,
-    "OffsetY": 16,
-    "PulseSpeed": 5000,
-    "PulseMinRadius": 1
+"UniformAnimation": {
+    "StartingFrame": 8, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+    "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
+    "Duration": 50, // Duration of each frame in milliseconds
+
+    // This is the animation that plays when the companion is not moving
+    "IdleAnimation": {
+      "StartingFrame": 16,
+      "NumberOfFrames": 2,
+      "Duration": 500
+    }
 }
 ```
 
