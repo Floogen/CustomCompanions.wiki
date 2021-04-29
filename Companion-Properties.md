@@ -24,8 +24,6 @@ Property | Required | Description | Default
 `LeftAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving left.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
 `RightAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving right.<br/> See [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) | `N/A`
 
-
-
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 3. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
@@ -34,6 +32,36 @@ Property | Required | Description | Default
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
 7. <a name="ignoreDistance">If set to `-1`, it will be treated as no limit.</a>
 8. <a name="directionalAnimation">Only required if **not** using `UniformAnimation`. Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
+
+# Animation Properties
+The Animation properties consist of several different objects.
+
+There are a few important things to note:
+* `UniformAnimation` is not required if using the directional animations (`UpAnimation`, `LeftAnimation`, etc.)
+* If using directional animations, **all four must be defined** (`UpAnimation`, `LeftAnimation`, etc.)
+
+## UniformAnimation / UpAnimation / DownAnimation / LeftAnimation / RightAnimation
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`StartingFrame` | `true` <sup>[1](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
+`NumberOfFrames` | `true` <sup>[1](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
+`Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
+`ManualFrames` | `false` | See [ManualFrames]() | `N/A`
+`IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation]() | `N/A`
+
+1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
+
+Example:
+```jsonc
+"Light": {
+    "Color": [ 255, 255, 255, 255 ],
+    "Radius": 2.5,
+    "OffsetX": 8,
+    "OffsetY": 16,
+    "PulseSpeed": 5000,
+    "PulseMinRadius": 1
+}
+```
 
 # Color Properties
 The Color property accepts a list of RGBA colors. One is picked at random during the spawning process of the companion.
