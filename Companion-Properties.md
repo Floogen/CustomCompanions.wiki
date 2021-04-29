@@ -11,7 +11,7 @@ Property | Required | Description | Default
 `MaxDistanceBeforeTeleport` | `false` | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `IdleBehavior` | `false` | [`Nothing`, `Hover`, `Wander`, `Jumper`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `Nothing`
-`Colors` | `false` | List of colors to overlay on the sprite. One is picked at random when spawned.<br>See [Colors]() for more details. | `N/A`
+`Colors` | `false` | List of colors to overlay on the sprite. One is picked at random when spawned.<br>See [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors) for more details. | `N/A`
 `IsPrismatic` | `false` | Set `true` for the companion's colors to change like a Prismatic Slime.<br/>If Colors contains values, the companion will randomly be pick a color or prismatic. | `false`
 `Light` | `false` | See [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties). | `N/A`
 `Sounds` | `false` | See [Sound](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties). | `N/A`
