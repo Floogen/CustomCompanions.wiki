@@ -33,4 +33,4 @@ Property | Required | Description | Default
 5. <a name="offsetX">Negative values will spawn to left of player, positive will spawn to right of player.</a>
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
 7. <a name="ignoreDistance">If set to `-1`, it will be treated as no limit.</a>
-8. <a name="directionalAnimation">Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
+8. <a name="directionalAnimation">Only required if **not** `UniformAnimation` using Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
