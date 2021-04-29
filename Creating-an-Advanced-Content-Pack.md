@@ -34,3 +34,28 @@ Under the content pack's main folder, besides the `Companion` folder, create an 
 │
 └── Objects
 ```
+
+Underneath the `Object` folder, create an `object.json` file. It should look something like this:
+```jsonc
+{
+  "Name": "AuthorName.Rings.ExampleRing",
+  "Companions": {
+    "ExampleCompanionUsingCustomAsset": {
+      "NumberToSummon": 1
+    }
+  },
+  "Description": "Fill this in!",
+  "Category": "Ring",
+  "Recipe": null,
+  "Price": 0,
+  "CanPurchase": true,
+  "PurchaseFrom": "HatMouse",
+  "PurchasePrice": 100,
+  "NameLocalization": {
+    "en": "Example Ring"
+  }
+}
+```
+
+If you have experience with Json Assets, you'll notice the `Companions` property is something that isn't usually included in an `object.json` file. This is the property Custom Companions uses to link the ring to the content pack's companions.
+
