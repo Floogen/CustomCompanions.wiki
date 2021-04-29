@@ -19,3 +19,29 @@ Property | Argument Name | Argument Order
 `HOVER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
 `WANDER` | `DashMultiplier`: Decimal value that influences the speed of the random dashes<br/>`MinTimeBetweenDash`: Minimum amount of milliseconds before the next dash occurs | `[DashMultiplier, MinTimeBetweenDash]`
 `JUMPER` | `JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[JumpScale, RandomJumpBoostMultiplier]`
+
+# Examples
+`WANDER` Example:
+```jsonc
+{
+  "Name": "ExampleFlyingCompanion",
+  "Type": "Flying", 
+  "TravelSpeed": 6, 
+  "SpawnOffsetX": -20, 
+  "SpawnOffsetY": 0, 
+  "MaxIdleDistance": 512,
+  "MaxDistanceBeforeTeleport": -1,
+  "IdleBehavior": "Wander", 
+  "IdleArguments": [ 5, 5000 ],
+
+  "FrameSizeWidth": 16,
+  "FrameSizeHeight": 32,
+  "TileSheetPath": "Characters\\Monsters\\Bat",
+
+  "UniformAnimation": {
+    "StartingFrame": 0
+    "NumberOfFrames": 4
+    "Duration": 50
+  }
+}
+```
