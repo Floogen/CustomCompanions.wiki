@@ -2,7 +2,7 @@ Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the companion (Must not contain spaces) | `N/A`
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
-`EnableFarmerCollision` | **Optional** | Set `true` to enable collision with players (**Only works with map-based spawns**) | `false`
+`EnableFarmerCollision` | **Optional** | Set `true` to enable collision with players <sup>[4](#collision)</sup> | `false`
 `TravelSpeed` | **Optional** | Speed at which the companion travels | `6`
 `SpawnDirection` | **Optional** | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
@@ -16,3 +16,4 @@ Property |  | Description | Default
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 3. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
+4. <a name="collision">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
