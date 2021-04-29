@@ -6,6 +6,10 @@
 * [Spawning a Companion via JA Rings][rings]
 * [Spawning a Companion via SMAPI][smapi]
 
+# Templates
+* [Basic Template][]
+* [Ring Template][]
+
 # FAQ
 * [Frequently Asked Questions][faq]
 
