@@ -1,4 +1,4 @@
-Property | Is Required | Description | Default
+Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | Name of the companion (Must not contain spaces) | `N/A`
 `Type` | `true` | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
