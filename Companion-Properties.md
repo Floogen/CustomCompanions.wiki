@@ -38,6 +38,7 @@ The Animation properties consist of several different objects.
 There are a few important things to note:
 * `UniformAnimation` is not required if using the directional animations (`UpAnimation`, `LeftAnimation`, etc.)
 * If using directional animations, **all four must be defined** (`UpAnimation`, `LeftAnimation`, etc.)
+* If both `UniformAnimation` and the directional animations are given, the directional animations will be used
 
 ## UniformAnimation / UpAnimation / DownAnimation / LeftAnimation / RightAnimation
 Property | Required | Description | Default
@@ -50,19 +51,43 @@ Property | Required | Description | Default
 
 1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 
-UniformAnimation Example (with IdleAnimation):
+`UniformAnimation` Example:
 ```jsonc
 "UniformAnimation": {
     "StartingFrame": 8, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
     "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
-    "Duration": 50, // Duration of each frame in milliseconds
+    "Duration": 50 // Duration of each frame in milliseconds
+}
+```
 
-    // This is the animation that plays when the companion is not moving
-    "IdleAnimation": {
-      "StartingFrame": 16,
-      "NumberOfFrames": 2,
-      "Duration": 500
-    }
+Directional Example:
+```jsonc
+// This plays when the companion travels upwards
+"UpAnimation": {
+  "StartingFrame": 8,
+  "NumberOfFrames": 4,
+  "Duration": 100
+},
+
+// This plays when the companion travels downwards
+"DownAnimation": {
+  "StartingFrame": 0,
+  "NumberOfFrames": 4,
+  "Duration": 100
+},
+
+// This plays when the companion travels left
+"LeftAnimation": {
+  "StartingFrame": 12,
+  "NumberOfFrames": 4,
+  "Duration": 100
+},
+
+// This plays when the companion travels right
+"RightAnimation": {
+  "StartingFrame": 4,
+  "NumberOfFrames": 4,
+  "Duration": 100
 }
 ```
 
@@ -72,9 +97,9 @@ The Color property accepts a list of RGBA colors. One is picked at random during
 Example:
 ```jsonc
 "Colors": [
-    [ 255, 255, 255, 255 ],
-    [ 255, 198, 0, 255 ],
-    [ 129, 198, 225, 130 ]
+  [ 255, 255, 255, 255 ],
+  [ 255, 198, 0, 255 ],
+  [ 129, 198, 225, 130 ]
 ]
 ```
 
@@ -92,12 +117,12 @@ Property | Required | Description | Default
 Example:
 ```jsonc
 "Light": {
-    "Color": [ 255, 255, 255, 255 ],
-    "Radius": 2.5,
-    "OffsetX": 8,
-    "OffsetY": 16,
-    "PulseSpeed": 5000,
-    "PulseMinRadius": 1
+  "Color": [ 255, 255, 255, 255 ],
+  "Radius": 2.5,
+  "OffsetX": 8,
+  "OffsetY": 16,
+  "PulseSpeed": 5000,
+  "PulseMinRadius": 1
 }
 ```
 
@@ -116,11 +141,11 @@ Property | Required | Description | Default
 Example:
 ```jsonc
 "Sounds": [
-    {
-      "SoundName": "croak",
-      "WhenToPlay": "Idle",
-      "TimeBetweenSound": 1000,
-      "ChanceOfPlaying": 0.3
-    }
+  {
+    "SoundName": "croak",
+    "WhenToPlay": "Idle",
+    "TimeBetweenSound": 1000,
+    "ChanceOfPlaying": 0.3
+  }
 ]
 ```
