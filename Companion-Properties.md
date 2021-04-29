@@ -26,7 +26,6 @@ Property | Required | Description | Default
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
-3. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 4. <a name="mapBasedOnly">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
 5. <a name="offsetX">Negative values will spawn to left of player, positive will spawn to right of player.</a>
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
