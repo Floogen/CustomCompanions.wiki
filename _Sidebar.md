@@ -13,6 +13,7 @@
 
 # Resources
 * [Animating][animating]
+* [Idle Behaviors][behaviors]
 * [Light & Sound][lightAndSound]
 * [Companion Properties][properties]
 * [Frequently Asked Questions][faq]
@@ -23,6 +24,7 @@
 [tile]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile
 [smapi]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI
 [animating]: https://github.com/Floogen/CustomCompanions/wiki/Animating
+[behaviors]: https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors
 [lightAndSound]: https://github.com/Floogen/CustomCompanions/wiki/Light-&-Sound
 [properties]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties
 [faq]: https://github.com/Floogen/CustomCompanions/wiki/FAQ
