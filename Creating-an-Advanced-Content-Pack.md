@@ -1,3 +1,5 @@
+# Structure
+An advanced Custom Companions content pack consists of the following structure:
 ```
 [CC] Basic Template Pack
 ├── manifest.json
