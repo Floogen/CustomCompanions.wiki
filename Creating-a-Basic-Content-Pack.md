@@ -17,6 +17,7 @@ This basic content pack enables map-based creature spawning.
 
 **Note:** You can see by the sub-folder names `ExampleCompanionUsingCustomAsset` and `ExampleCompanionUsingGameAsset` that the former uses a custom asset (via `companion.png`) and the latter uses existing game assets (specified in `companion.json`).
 
+If this is your first time creating a content pack ever, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
 
 &nbsp;
 # First Steps
@@ -35,8 +36,10 @@ It is important to note that the `manifest.json` file must contain the following
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Custom Companions [found here]().
 
 &nbsp;
-# Creating a Companion
-To add a companion to your content pack, you will first need to create a `Companions` sub-folder underneath your main content pack folder.
+# Creating Companions
+
+## The folder structure
+You will first need to create a `Companions` folder underneath your main content pack folder.
 
 After creating the `Companions` folder you'll want to create a sub-folder **for each companion** you want to add, like so:
 ```
@@ -45,6 +48,47 @@ After creating the `Companions` folder you'll want to create a sub-folder **for 
     ├── ExampleCompanionUsingCustomAsset
     │
     └── ExampleCompanionUsingGameAsset
+```
+&nbsp;
+## Adding companions
+To add a companion to your content pack, the framework requires a `companion.json` under each sub-folder of Companions.
+
+For example: 
+```
+.
+└── Companions
+    ├── ExampleCompanionUsingCustomAsset
+    │   ├── companion.json
+    │   └── companion.png
+    │
+    └── ExampleCompanionUsingGameAsset
+        └── companion.json
+```
+
+The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional.
+
+A full list of properties available for `companion.json` can be [found here](). A basic example can be seen below, which adds a flying Bat from Stardew Valley as **Flying** companion.
+
+```jsonc
+{
+  "Name": "ExampleCompanionUsingGameAsset",
+  "Type": "Flying", // Can either be Walking or Flying | Walking has collision with objects, Flying has no collision
+  "TravelSpeed": 6, // Speed at which the companion follows the player | Note: 6 is default farmer speed
+
+  "FrameSizeWidth": 16, // Width of each frame / tile in pixels | Default is 16
+  "FrameSizeHeight": 32, // Height of each frame / tile in pixels | Default is 16
+  "TileSheetPath": "Characters\\Monsters\\Bat", // Optional parameter, but needed if creating a companion with an existing in-game sprite (e.g. Animals\\Rabbit)
+
+  // UniformAnimation is the default moving animation played if none of the directional animations are provided (e.g. UpAnimation, LeftAnimation, etc.)
+  // IMPORTANT NOTE: This animation will be ignored if any of the directional animations are included in this JSON
+  "UniformAnimation": {
+    "StartingFrame": 0, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+    "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
+    "Duration": 50, // Duration of each frame in milliseconds
+    ],
+  }
+}
+
 ```
 
 &nbsp;
