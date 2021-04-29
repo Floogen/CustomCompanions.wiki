@@ -131,15 +131,14 @@ If you want to utilize your own sprite assets, you'll need to add a `companion.p
 
 **Note:** Remove the `TileSheetPath` property if using a custom sprite.
 
-## Animating, Light and Sounds
+## Animating, Idle Behaviors, Light and Sounds
 Custom Companions has several advanced properties that can be used to modify the companion's appearance and idle behavior.
 
-As such, these properties are broken down into their own sections to better convey the information:
+As such, these properties are broken down into their own sections:
 * [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating)
 * [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)
 * [Light & Sound](https://github.com/Floogen/CustomCompanions/wiki/Light-&-Sound)
 
-&nbsp;
 # TL;DR Edition
 1. Create a parent folder with content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
