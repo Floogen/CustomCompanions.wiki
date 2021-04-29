@@ -20,13 +20,19 @@ A basic Custom Companions content pack consists of the following structure:
 **Note:** You can see by the sub-folder names `ExampleCompanionUsingCustomAsset` and `ExampleCompanionUsingGameAsset` that the former uses a custom asset (via `companion.png`) and the latter uses existing game assets (specified in `companion.json`).
 
 <br/><br/>
-If this is your first time creating a content pack ever, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
+If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
 
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[CC] Example Pack`.
 
 After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [template manifest.json]() as a reference.
-<br/><br/><br/>
+
+For example:
+```
+[CC] Example Pack
+└──  manifest.json
+```
+<br/><br/>
 It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Custom Companions:
 ```json
 "ContentPackFor": {
@@ -40,7 +46,7 @@ It is important to note that the `manifest.json` file must contain the following
 &nbsp;
 # Creating Companions
 
-## The folder structure
+### The folder structure
 You will first need to create a `Companions` folder underneath your main content pack folder.
 
 After creating the `Companions` folder you'll want to create a sub-folder **for each companion** you want to add, like so:
@@ -123,6 +129,7 @@ If you want to utilize your own sprite assets, you'll need to add a `companion.p
 **Note:** Remove the `TileSheetPath` property if using a custom sprite.
 
 ## Animating
+
 
 &nbsp;
 # TL;DR Edition
