@@ -173,7 +173,7 @@ Property | Required | Description | Default
 }
 ```
 
-# Color Properties
+# Colors Properties
 The Color property accepts a list of RGBA colors. One is picked at random during the spawning process of the companion.
 
 Example:
