@@ -14,7 +14,8 @@ Property | Description
 
 These behaviors can also be tweaked by using `IdleArguments`. The arguments each `IdleBehavior` takes is as follows:
 Property | Argument Name | Argument Order
------------- | -------------
+------------ | ------------- | -------------
 `NOTHING` | `N/A` | `N/A`
 `HOVER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
 `WANDER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
+`JUMPER` | `JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[JumpScale, RandomJumpBoostMultiplier]`
