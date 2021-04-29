@@ -1,6 +1,7 @@
 The framework can spawn any added custom companions through the **back** map tile property.
 
-To do so, you need to add the custom property **CustomCompanions** to a **back** tile and set the value to `SPAWN QUANTITY_HERE MANIFEST_UNIQUE_ID.COMPANION_NAME`
+To do so, you need to add the custom property **CustomCompanions** to a **back** tile and set the value:
+`SPAWN QUANTITY_TO_SPAWN MANIFEST_UNIQUE_ID.COMPANION_NAME`
 
 Here's an example: `Spawn 1 ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion`
 
