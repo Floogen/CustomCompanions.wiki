@@ -1,6 +1,6 @@
 A basic content pack for Custom Companions has support for spawning companions via map tile properties.
 
-It is also the foundation for the [advanced content packs](), which support spawning companions through Json Asset created rings.
+It is also the foundation for the [advanced content packs](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack), which support spawning companions through Json Asset created rings.
 
 # Structure
 A basic Custom Companions content pack consists of the following structure:
