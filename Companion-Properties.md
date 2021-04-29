@@ -2,6 +2,7 @@ Property |  | Description
 ------------ | ------------- | -------------
 `Name` | **Required** | Mame of the companion (Must not contain spaces)
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking has collision with objects, Flying has no collision)
+`EnableFarmerCollision` | **Optional** | Set `true` to enable collision with the farmer (**Only works with map-based spawns**)
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
 `TileSheetPath` | **Optional** <sup>[1](#tileSheetPath)</sup> | Height of each frame / tile in pixels
