@@ -142,7 +142,7 @@ If you want to utilize your own sprite assets, you'll need to add a `companion.p
 Custom Companions has several advanced properties that can be used to modify the companion's appearance and idle behavior.
 
 As such, these properties are broken down into their own sections:
-* [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating)
+* [Animating](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties)
 * [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)
 * [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors-properties)
 * [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties)
@@ -152,3 +152,5 @@ As such, these properties are broken down into their own sections:
 If you'd like your newly created companions to follow your player, you'll need to implement an [advanced content pack](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack).
 
 If you're looking to spawn the companions through a map tile, then you'll want to [look here](https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile).
+
+If you're looking for examples, see the [examples page](https://github.com/Floogen/CustomCompanions/wiki/Examples).
