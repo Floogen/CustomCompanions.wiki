@@ -29,7 +29,7 @@ It is important to note that the file must contain the following for it to be a 
 }
 ```
 
-**Note:** For `"MinimumVersion": "USE.LATEST.VERSION"` replace it with the latest version number of Custom Companions [found here]().
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Custom Companions [found here]().
 
 &nbsp;
 # Creating the Companions
