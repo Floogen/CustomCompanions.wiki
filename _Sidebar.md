@@ -5,8 +5,10 @@
 * [Spawning a Companion via JA Rings][rings]
 * [Spawning a Companion via Map Tile][tile]
 
-# FAQ
-* [Frequently Asked Questions][faq]
+
+&nbsp;
+&nbsp;
+## [Frequently Asked Questions][faq]
 
 [basic]: https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack
 [rings]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-JA-Rings
