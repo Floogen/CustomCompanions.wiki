@@ -1,22 +1,22 @@
-Property |  | Description | Default
+Property | Is Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | **Required** | Name of the companion (Must not contain spaces) | `N/A`
-`Type` | **Required** | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
-`EnableFarmerCollision` | **Optional** | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
-`TravelSpeed` | **Optional** | Speed at which the companion travels | `6`
-`SpawnDirection` | **Optional** | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
-`SpawnOffsetX` | **Optional** | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
-`SpawnOffsetY` | **Optional** | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
-`MaxIdleDistance` | **Optional** | Determines how far away the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
-`MaxDistanceBeforeTeleport` | **Optional** | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
-`InspectionDialogue` | **Optional** | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
-`FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
-`FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
-`TileSheetPath` | **Optional**<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
-`UniformAnimation` | **Required**<sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction | `N/A`
-`StartingFrame` | **Required**<sup>[3](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
-`NumberOfFrames` | **Required**<sup>[3](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
-`Duration` | **Required**<sup>[3](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
+`Name` | `true` | Name of the companion (Must not contain spaces) | `N/A`
+`Type` | `true` | `"Walking"` or `"Flying"` (Walking collides with objects) | `N/A`
+`EnableFarmerCollision` | `false` | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
+`TravelSpeed` | `false` | Speed at which the companion travels | `6`
+`SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
+`SpawnOffsetX` | `false` | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
+`SpawnOffsetY` | `false` | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
+`MaxIdleDistance` | `false` | Determines how far away the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
+`MaxDistanceBeforeTeleport` | `false` | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
+`InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
+`FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
+`FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
+`TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
+`UniformAnimation` | `true`<sup>[2](#uniformAnimation)</sup> | Animation that is always played, regardless of the moving direction | `N/A`
+`StartingFrame` | `true`<sup>[3](#frameValues)</sup> | Index of the first frame for this animation | `N/A`
+`NumberOfFrames` | `true`<sup>[3](#frameValues)</sup> | Number of frames to play (including the StartingFrame) in sequential order | `N/A`
+`Duration` | `true`<sup>[3](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
