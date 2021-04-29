@@ -2,8 +2,8 @@
 * [Creating a Basic Content Pack][basic]
 
 # Spawning
-* [Spawning a Companion via JA Rings][rings]
 * [Spawning a Companion via Map Tile][tile]
+* [Spawning a Companion via JA Rings][rings]
 * [Spawning a Companion via SMAPI][smapi]
 
 # FAQ
