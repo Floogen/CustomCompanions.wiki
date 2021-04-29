@@ -1,5 +1,5 @@
 A basic content pack for Custom Companions has support for spawning companions via map tile properties.
-
+<br/><br/>
 # Structure
 A basic Custom Companions content pack consists of the following structure:
 ```
