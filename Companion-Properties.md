@@ -92,7 +92,7 @@ Directional Example:
 ```
 
 ### ManualFrames
-`ManualFrames` is an optional object that can be used in place of `StartingFrame`, `NumberOfFrames` and `Duration`. This is useful if the sprite sheet you're referencing does have the animations in a sequential order.
+`ManualFrames` is an optional object that can be used in place of `StartingFrame`, `NumberOfFrames` and `Duration`. This is useful if the sprite sheet you're referencing doesn't have the animations in a sequential order.
 
 Some things to note:
 * If `StartingFrame` and `ManualFrames` are both given, `ManualFrames` will take priority
