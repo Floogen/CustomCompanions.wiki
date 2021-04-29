@@ -80,7 +80,7 @@ Property |  | Description
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating]() section below for more details.</a>
-4. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating]() section below for more details.</a>
+3. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating]() section below for more details.</a>
 
 ### Basic example
 This is a simple `companion.json`, which adds a silent flying Bat (using existing game assets) as a **Flying** companion.
