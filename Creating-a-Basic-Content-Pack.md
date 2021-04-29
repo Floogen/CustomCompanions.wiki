@@ -76,7 +76,7 @@ For example:
         └── companion.json
 ```
 
-The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional. A full list of properties available can be [found here](), with full details on what each one does. 
+The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional. A full list of properties available can be [found here](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties), with full details on what each one does. 
 
 Here's a brief overview of the required properties for a bare minimum `companion.json`:
 Property |  | Description | Default
