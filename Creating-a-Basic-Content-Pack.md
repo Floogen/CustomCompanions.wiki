@@ -83,7 +83,7 @@ Property |  | Description
 4. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating]() section below for more details.</a>
 
 ### Basic example
-This is a simple `companion.json`, which adds a flying Bat (using existing game assets) as a **Flying** companion.
+This is a simple `companion.json`, which adds a silent flying Bat (using existing game assets) as a **Flying** companion.
 
 ```jsonc
 {
