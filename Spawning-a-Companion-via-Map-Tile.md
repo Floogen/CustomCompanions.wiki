@@ -1,1 +1,30 @@
-TBF
+The framework can spawn any added custom companions through the **back** map tile property.
+
+To do so, you need to add the custom property **CustomCompanions** to a **back** tile and set the value to `SPAWN QUANTITY_HERE MANIFEST_UNIQUE_ID.COMPANION_NAME`
+
+Here's an example: `Spawn 1 ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion`
+
+The back tile's custom property can be set via Tiled, like so:
+
+
+You can also use [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#tiles-and-tile-properties) to set the back tile's custom property, like so:
+```json
+{
+   "Format": "1.22.0",
+   "Changes": [
+      {
+         "Action": "EditMap",
+         "Target": "Maps/Farm",
+         "MapTiles": [
+            {
+               "Position": { "X": 72, "Y": 15 },
+               "Layer": "Back",
+               "SetProperties": {
+                  "CustomCompanions": "ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion"
+               }
+            }
+         ]
+      },
+   ]
+}
+```
