@@ -35,7 +35,7 @@ It is important to note that the file must contain the following for it to be a 
 # Creating the Companions
 
 &nbsp;
-# TLDR Edition
+# TL;DR Edition
 1. Create a parent folder with content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Companions`, add it under the content pack's main folder.
