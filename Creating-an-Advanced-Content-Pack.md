@@ -70,3 +70,13 @@ Property | Description
 Any of the other properties available through Json Assets are entirely up to you. In the example above, we set the `PurchaseFrom` to `"HatMouse"`, however you could change that to any valid value you'd like.
 
 # Linking Companions to Rings
+To link the custom companions with the content pack to a Json Asset ring, you need to the `Companions` property to be set like so:
+```jsonc
+"Companions": {
+  "COMPANION_NAME_HERE": { // This should be the value of your companion.json's "Name" property
+    "NumberToSummon": 1
+  }
+}
+```
+
+The `Companions` property takes a list of key-value pairs consisting of the `"Name"` property from `companion.json` and the property `"NumberToSummon"`.
