@@ -1,1 +1,0 @@
-[Return to Home](https://github.com/Floogen/CustomCompanions/wiki)
