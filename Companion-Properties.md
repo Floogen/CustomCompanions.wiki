@@ -44,7 +44,7 @@ Example:
     [ 255, 255, 255, 255 ],
     [ 255, 198, 0, 255 ],
     [ 129, 198, 225, 130 ]
-  ]
+]
 ```
 
 # Light Properties
@@ -67,4 +67,27 @@ Example:
     "OffsetY": 16,
     "PulseSpeed": 5000,
     "PulseMinRadius": 1
-  }
+}
+
+# Sounds Properties
+The Sounds property accepts a list of Sound objects, which themselves contains several parameters.
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`SoundName` | `true` | Name of in-game sound (see the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0R c9BwQsj3h6sjyo/edit#gid=239695361))  | `N/A`
+`WhenToPlay`<sup>[1](#whenToPlay)</sup> | `true` | [`Always`, `Idle`, `Moving`] Determines when to play the sound | `N/A`
+`TimeBetweenSound` | `true` | Minimum amount of milliseconds to wait between playing the sound | `0`
+`ChanceOfPlaying`<sup>[2](#chanceToPlay)</sup> | `false` | Gives the sound a random chance to play after TimeBetweenSound. Accepts decimals | `1`
+
+1. <a name="whenToPlay">`Idle` will only play when the companion is standing still, `Moving` will play when moving and `Always` will well, always play!</a>
+2. <a name="chanceToPlay">A value of 1 will always play after `TimeBetweenSound`. A value of 0.5 will play 50% of the time after `TimeBetweenSound`.</a>
+
+Example:
+```jsonc
+"Sounds": [
+    {
+      "SoundName": "croak", // Name of in-game sound (capitalization sensitive)
+      "WhenToPlay": "Idle", // Optional parameter, determines when to play the sound | Options: [Always, Idle, Moving]
+      "TimeBetweenSound": 1000, // Minimum amount of milliseconds to wait between playing the sound
+      "ChanceOfPlaying": 0 // Gives the sound a random chance to play after TimeBetweenSound | Default 1 (e.g. always)
+    }
+]
