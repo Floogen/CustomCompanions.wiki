@@ -1,1 +1,1 @@
-TBF
+The framework supports spawning map-based companions via the following debug command: `cc_spawnCompanion`
