@@ -49,7 +49,7 @@ Property | Required | Description | Default
 `NumberOfFrames` | `true` <sup>[1](#frameValues)</sup> | Number of frames to play (including the `StartingFrame`) in sequential order | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of each frame in milliseconds | `N/A`
 `ManualFrames` | `false` | See [ManualFrames](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#manualframes) | `N/A`
-`IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation]() | `N/A`
+`IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#idleanimation) | `N/A`
 
 1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
 
