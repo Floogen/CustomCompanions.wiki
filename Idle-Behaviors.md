@@ -12,6 +12,7 @@ Property | Description
 
 <br/>
 
+### Idle Arguments
 These behaviors can optionally be tweaked using `IdleArguments`. The arguments each `IdleBehavior` takes is as follows:
 Property | Argument Name | Argument Order
 ------------ | ------------- | -------------
