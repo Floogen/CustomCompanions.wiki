@@ -4,8 +4,6 @@
 # Spawning
 * [Spawning a Companion via JA Rings][rings]
 * [Spawning a Companion via Map Tile][tile]
-
-
 &nbsp;
 &nbsp;
 ## [Frequently Asked Questions][faq]
