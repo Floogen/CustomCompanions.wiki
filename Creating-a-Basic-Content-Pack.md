@@ -81,7 +81,7 @@ The file `companion.json` determines the name, type, animation and behavior of t
 Here's a brief overview of the required properties for a bare minimum `companion.json`:
 Property |  | Description
 ------------ | ------------- | -------------
-`Name` | **Required** | Mame of the companion (Must not contain spaces)
+`Name` | **Required** | Name of the companion (Must not contain spaces)
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking has collision with objects, Flying has no collision)
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
