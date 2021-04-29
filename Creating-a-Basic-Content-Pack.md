@@ -1,4 +1,4 @@
-# Overview
+# Structure
 A basic Custom Companions content pack consists of the following structure:
 ```
 [CC] Basic Template Pack
