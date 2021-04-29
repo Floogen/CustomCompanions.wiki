@@ -88,17 +88,16 @@ This is a simple `companion.json`, which adds a silent flying Bat (using existin
 ```jsonc
 {
   "Name": "ExampleCompanionUsingGameAsset",
-  "Type": "Flying", // Can either be Walking or Flying | Walking has collision with objects, Flying has no collision
+  "Type": "Flying",
 
-  "FrameSizeWidth": 16, // Width of each frame / tile in pixels | Default is 16
-  "FrameSizeHeight": 32, // Height of each frame / tile in pixels | Default is 16
-  "TileSheetPath": "Characters\\Monsters\\Bat", // Optional parameter, but required if creating a companion with an existing in-game sprite (e.g. Animals\\Rabbit)
+  "FrameSizeWidth": 16,
+  "FrameSizeHeight": 32,
+  "TileSheetPath": "Characters\\Monsters\\Bat",
 
-  // UniformAnimation is the default moving animation played if none of the directional animations are provided (e.g. UpAnimation, LeftAnimation, etc.)
   "UniformAnimation": { // Note: This animation will be ignored if any of the directional animations are included in this JSON
-    "StartingFrame": 0, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
-    "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
-    "Duration": 50, // Duration of each frame in milliseconds
+    "StartingFrame": 0,
+    "NumberOfFrames": 4,
+    "Duration": 50,
     ],
   }
 }
