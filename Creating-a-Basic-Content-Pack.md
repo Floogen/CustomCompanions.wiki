@@ -118,6 +118,7 @@ If you want to utilize your own sprite assets, you'll need to add a `companion.p
 
 **Note:** Remove the `TileSheetPath` property if using a custom sprite.
 
+## Animating
 &nbsp;
 # TL;DR Edition
 1. Create a parent folder with content pack's name.
