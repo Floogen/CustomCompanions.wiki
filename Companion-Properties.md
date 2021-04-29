@@ -7,7 +7,7 @@ Property |  | Description | Default
 `SpawnDirection` | **Optional** | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `SpawnOffsetX` | **Optional** | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
 `SpawnOffsetY` | **Optional** | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
-`MaxIdleDistance` | **Optional** | Determines how far away (in pixels) the companion can be during idle behavior before traveling back towards its anchor | `128`
+`MaxIdleDistance` | **Optional** | Determines how far away the companion travel during idle behavior | `128`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | **Optional**<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
