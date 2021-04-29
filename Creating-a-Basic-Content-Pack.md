@@ -80,8 +80,7 @@ A full list of properties available for `companion.json` can be [found here](). 
   "TileSheetPath": "Characters\\Monsters\\Bat", // Optional parameter, but needed if creating a companion with an existing in-game sprite (e.g. Animals\\Rabbit)
 
   // UniformAnimation is the default moving animation played if none of the directional animations are provided (e.g. UpAnimation, LeftAnimation, etc.)
-  // IMPORTANT NOTE: This animation will be ignored if any of the directional animations are included in this JSON
-  "UniformAnimation": {
+  "UniformAnimation": { // Note: This animation will be ignored if any of the directional animations are included in this JSON
     "StartingFrame": 0, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
     "NumberOfFrames": 4, // Number of frames to play (including the StartingFrame) in sequential order 
     "Duration": 50, // Duration of each frame in milliseconds
