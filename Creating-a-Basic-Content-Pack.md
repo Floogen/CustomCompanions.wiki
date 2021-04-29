@@ -2,6 +2,9 @@ A basic content pack for Custom Companions has support for spawning companions v
 
 It is also the foundation for the [advanced content packs](https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack), which support spawning companions through Json Asset created rings.
 
+<br/>
+Template files are available, however it is still suggested to read this to understand what is required of a Custom Companions content pack.
+
 # Structure
 A basic Custom Companions content pack consists of the following structure:
 ```
