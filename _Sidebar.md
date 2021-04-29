@@ -1,6 +1,6 @@
 # Overview
 * [Creating a Basic Content Pack][basic]
-* [Creating a Advanced Content Pack][advanced]
+* [Creating an Advanced Content Pack][advanced]
 
 # Spawning
 * [Spawning a Companion via Map Tile][tile]
