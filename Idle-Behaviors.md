@@ -7,7 +7,7 @@ Property | Description
 ------------ | -------------
 `NOTHING` | Will stand still during idle (animations will still play)
 `HOVER` | Will move up and down slightly on the Y axis
-`WANDER` | Will move around sporadically on the X and Y axis
+`WANDER` | Will dash around sporadically on the X and Y axis
 `JUMPER` | Will randomly jump around
 
 <br/>
@@ -17,5 +17,5 @@ Property | Argument Name | Argument Order
 ------------ | ------------- | -------------
 `NOTHING` | `N/A` | `N/A`
 `HOVER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
-`WANDER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
+`WANDER` | `DashMultiplier`: Decimal value that influences the speed of the random dashes<br/>`MinTimeBetweenDash`: Minimum amount of milliseconds before the next dash occurs | `[DashMultiplier, MinTimeBetweenDash]`
 `JUMPER` | `JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[JumpScale, RandomJumpBoostMultiplier]`
