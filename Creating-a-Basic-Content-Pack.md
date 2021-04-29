@@ -72,9 +72,9 @@ Property |  | Description
 `Type` | **Required** | `"Walking"` or `"Flying"` (Walking has collision with objects, Flying has no collision)
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels
-`TileSheetPath` | **Optional**<sup>[1](#tileSheets)</sup> | Height of each frame / tile in pixels
+`TileSheetPath` | **Optional**<sup>[1](#tileSheetPath)</sup> | Height of each frame / tile in pixels
 
-1.<a name="tileSheets">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`)</a>
+1.<a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 
 ### Basic example
 This is a simple `companion.json`, which adds a flying Bat (using existing game assets) as a **Flying** companion.
