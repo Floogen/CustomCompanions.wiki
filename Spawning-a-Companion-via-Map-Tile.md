@@ -6,9 +6,12 @@ To do so, you need to add the custom property **CustomCompanions** to a **back**
 
 Here's an example: `Spawn 1 ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion`
 
+## Using Tiled
 The back tile's custom property can be set via [Tiled](https://www.mapeditor.org/), like so:
 ![](https://github.com/Floogen/CustomCompanions/blob/3676401620b9d3f232a1e7c09757c55a1e988b0c/CustomCompanions/docs/images/tiled_example.PNG)
 
+
+## Using Content Patcher
 You can also use [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#tiles-and-tile-properties) to set the back tile's custom property, like so:
 ```json
 {
