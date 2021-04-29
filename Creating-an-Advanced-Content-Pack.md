@@ -80,3 +80,18 @@ To link the custom companions with the content pack to a Json Asset ring, you ne
 ```
 
 The `Companions` property takes a list of key-value pairs consisting of the `"Name"` property from `companion.json` and the property `"NumberToSummon"`.
+
+## Multiple companions to one ring
+You can have many custom companions associated to a single ring. Each time the player equips it, the framework will pick one randomly to spawn.
+
+An example of multiple companions associated to one ring:
+```jsonc
+"Companions": {
+  "ExampleCompanionUsingCustomAsset": {
+    "NumberToSummon": 1
+  },
+  "ExampleCompanionUsingGameAsset": {
+    "NumberToSummon": 3
+  }
+}
+```
