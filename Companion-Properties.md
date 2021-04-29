@@ -77,7 +77,7 @@ Property | Required | Description | Default
 `SoundName` | `true` | Name of in-game sound (see the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0R c9BwQsj3h6sjyo/edit#gid=239695361))  | `N/A`
 `WhenToPlay`<sup>[1](#whenToPlay)</sup> | `true` | [`Always`, `Idle`, `Moving`] Determines when to play the sound | `N/A`
 `TimeBetweenSound` | `true` | Minimum amount of milliseconds to wait between playing the sound | `0`
-`ChanceOfPlaying`<sup>[2](#chanceToPlay)</sup> | `false` | Gives the sound a random chance to play after TimeBetweenSound. Accepts decimals | `1`
+`ChanceOfPlaying`<sup>[2](#chanceToPlay)</sup> | `false` | Gives the sound a random chance to play after `TimeBetweenSound`. Accepts decimals | `1`
 
 1. <a name="whenToPlay">`Idle` will only play when the companion is standing still, `Moving` will play when moving and `Always` will always play!</a>
 2. <a name="chanceToPlay">A value of 1 will always play after `TimeBetweenSound`. A value of 0.5 will play 50% of the time after `TimeBetweenSound`.</a>
