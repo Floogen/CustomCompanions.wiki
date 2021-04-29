@@ -7,7 +7,7 @@ Property |  | Description | Default
 `SpawnDirection` | **Optional** | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `SpawnOffsetX` | **Optional** | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
 `SpawnOffsetY` | **Optional** | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
-`MaxIdleDistance` | **Optional** | Determines how far away the companion travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
+`MaxIdleDistance` | **Optional** | Determines how far away the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
 `MaxDistanceBeforeTeleport` | **Optional** | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
