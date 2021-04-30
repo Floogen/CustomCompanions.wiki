@@ -60,7 +60,7 @@ This pages has several examples of different companions I've put together to sho
 ```jsonc
 {
   "Name": "ExampleWanderWalkingCow",
-  "Type": "Walking", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
+  "Type": "Walking", // Can either be Walking, Jumping or Flying | Walking and Jumping has collision with objects, Flying has no collision
   "EnableFarmerCollision": true, // Optional parameter, determines if the companion will collide with the farmer | NOTE: Only usable with map-based spawns, does nothing for follower-based spawns (e.g. with rings)
   "TravelSpeed": 1, // Speed at which the companion follows the player
   "SpawnDirection": 1, // Optional parameter, determines which direction the companion will face when spawned (0 for up, 1 for right, 2 for down, 3 for right) | Default 2
@@ -153,7 +153,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Jumper SPenny [Using Game Assets | Follower | Walking]
+### Jumper SPenny [Using Game Assets | Follower | Jumping]
 
 <details>
   <summary>companion.json</summary>
@@ -161,7 +161,7 @@ This pages has several examples of different companions I've put together to sho
 ```jsonc
 {
   "Name": "ExampleJumperSPenny",
-  "Type": "Walking", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
+  "Type": "Jumping", // Can either be Walking, Jumping or Flying | Walking and Jumping has collision with objects, Flying has no collision
   "TravelSpeed": 4, // Speed at which the companion follows the player
   "SpawnOffsetX": 0, // X offset (from player) of where to spawn | Note: Negative values will spawn to left of player, positive will spawn to right of player
   "SpawnOffsetY": 0, // Y offset (from player) of where to spawn | Note: Negative values will spawn above player head, positive will spawn below player head
