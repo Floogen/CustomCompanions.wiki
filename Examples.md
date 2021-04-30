@@ -52,7 +52,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Wandering Cow [Using Game Assets | Map-based Spawn | Walking | Farmer Collision]
+### Wandering Cow [Using Game Assets | Map-based Spawn | Walking | Silent | Farmer Collision]
 
 <details>
   <summary>companion.json</summary>
