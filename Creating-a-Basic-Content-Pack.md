@@ -87,7 +87,7 @@ Here's a brief overview of the required properties for a bare minimum `companion
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the companion (Must not contain spaces) | `N/A`
-`Type` | **Required** | `"Walking"`, `"Jumping"` or `"Flying"` (Walking and Jumping collides with objects) | `N/A`
+`Type` | **Required** | `"Walking"`, `"Jumping"` or `"Flying"`<br/>(`Walking` and `Jumping` collides with objects) | `N/A`
 `FrameSizeWidth` | **Required** | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | **Required** | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | **Optional** <sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
