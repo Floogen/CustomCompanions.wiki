@@ -1,6 +1,6 @@
 This pages has several examples of different companions I've put together to show off some of the framework's capabilities.
 
-### Flying Bat [Using Game Assets | Follower | Flying]
+### Flying Bat [Using Game Assets | Flying]
 
 <details>
   <summary>companion.json</summary>
@@ -52,7 +52,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Wandering Cow [Using Game Assets | Map-based Spawn | Walking | Silent | Farmer Collision]
+### Wandering Cow [Using Game Assets | Walking | Silent | Farmer Collision]
 
 <details>
   <summary>companion.json</summary>
@@ -153,7 +153,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Jumper SPenny [Using Game Assets | Follower | Silent | Jumping]
+### Jumper SPenny [Using Game Assets | Silent | Jumping]
 
 <details>
   <summary>companion.json</summary>
@@ -199,7 +199,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Abigail Follower [Using Game Assets | Follower | Colors & Prismatic | Walking]
+### Abigail Follower [Using Game Assets | Colors & Prismatic | Walking]
 
 <details>
   <summary>companion.json</summary>
