@@ -153,7 +153,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Jumper SPenny [Using Game Assets | Follower | Jumping]
+### Jumper SPenny [Using Game Assets | Follower | Silent | Jumping]
 
 <details>
   <summary>companion.json</summary>
