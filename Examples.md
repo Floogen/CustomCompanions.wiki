@@ -160,7 +160,7 @@ This pages has several examples of different companions I've put together to sho
 
 ```jsonc
 {
-  "Name": "ExampleJumperSpenny",
+  "Name": "ExampleJumperSPenny",
   "Type": "Walking", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
   "TravelSpeed": 4, // Speed at which the companion follows the player
   "SpawnOffsetX": 0, // X offset (from player) of where to spawn | Note: Negative values will spawn to left of player, positive will spawn to right of player
