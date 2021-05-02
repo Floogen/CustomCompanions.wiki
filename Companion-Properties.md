@@ -7,8 +7,8 @@ Property | Required | Description | Default
 `SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `SpawnOffsetX` | `false` | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
 `SpawnOffsetY` | `false` | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
-`MaxIdleDistance` | `false` | Determines how far away the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
-`MaxDistanceBeforeTeleport` | `false` | Determines how far away the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
+`MaxIdleDistance` | `false` | Determines how far away (in pixels) the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
+`MaxDistanceBeforeTeleport` | `false` | Determines how far away (in pixels) the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `IdleBehavior` | `false` | [`"Nothing"`, `"Hover"`, `"Wander"`, `"Jumper"`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
