@@ -3,6 +3,8 @@ Property | Required | Description | Default
 `Name` | `true` | Name of the companion (Must not contain spaces) | `N/A`
 `Type` | `true` | `"Walking"`, `"Jumping"` or `"Flying"`<br/>(`Walking` and `Jumping` collides with objects) | `N/A`
 `EnableFarmerCollision` | `false` | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
+`EnableShadow` | `false` | Set `true` to enable a shadow under the the companion. <br/>Base size is relative to half the width of the companion. | `false`
+`EnableBreathing` | `false` | Set `true` to enable the breathing animation that villagers have.<br/> Note:only applies while standing still. | `false`
 `TravelSpeed` | `false` | Speed at which the companion travels | `6`
 `SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
 `SpawnOffsetX` | `false` | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
