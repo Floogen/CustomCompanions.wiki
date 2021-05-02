@@ -27,7 +27,7 @@ Property | Required | Description | Default
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) section for more details.</a>
-3. To convert from in-game tiles to pixels, multiply the number of tiles by 64 (e.g. 4 tiles would be 256).
+3. <a name="pixels">To convert from in-game tiles to pixels, multiply the number of tiles by 64 (e.g. 4 tiles would be 256).</a>
 4. <a name="mapBasedOnly">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
 5. <a name="offsetX">Negative values will spawn to left of player, positive will spawn to right of player.</a>
 6. <a name="offsetY">Negative values will spawn above player head, positive will spawn below player head.</a>
