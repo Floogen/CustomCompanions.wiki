@@ -219,7 +219,7 @@ Property | Required | Description | Default
 `TimeBetweenSound` | `true` | Minimum amount of milliseconds to wait between playing the sound | `0`
 `ChanceOfPlaying`<sup>[2](#chanceToPlay)</sup> | `false` | Gives the sound a random chance to play after `TimeBetweenSound`. Accepts decimals | `1`
 
-1. <a name="whenToPlay">`Idle` will only play when the companion is standing still, `Moving` will play when moving and `Always` will always play!</a>
+1. <a name="whenToPlay">`Idle` will only play when the companion is standing still, `Moving` will play when moving and `Always` will always play.</a>
 2. <a name="chanceToPlay">A value of 1 will always play after `TimeBetweenSound`. A value of 0.5 will play 50% of the time after `TimeBetweenSound`.</a>
 
 Example:
