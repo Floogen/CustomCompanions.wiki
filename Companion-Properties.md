@@ -51,7 +51,7 @@ Property | Required | Description | Default
 `ManualFrames` | `false` | See [ManualFrames](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#manualframes) | `N/A`
 `IdleAnimation` | `false` | Frames played when companion isn't moving. See [IdleAnimation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#idleanimation) | `N/A`
 
-1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Animating) section for more details.</a>
+1. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [ManualFrames](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#manualframes) section for more details.</a>
 
 `UniformAnimation` Example:
 ```jsonc
