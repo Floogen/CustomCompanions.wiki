@@ -4,6 +4,7 @@ Property | Required | Description | Default
 `Type` | `true` | `"Walking"`, `"Jumping"` or `"Flying"`<br/>(`Walking` and `Jumping` collides with objects) | `N/A`
 `EnableFarmerCollision` | `false` | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
 `EnableShadow` | `false` | Set `true` to enable a shadow under the the companion. <br/>Base size is relative to half the width of the companion. | `false`
+`Shadow` | `false` | See [Shadow](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#shadow-properties). | `false`
 `EnableBreathing` | `false` | Set `true` to enable the breathing animation that villagers have.<br/> Note: Only applies while the companion is standing still. | `false`
 `TravelSpeed` | `false` | Speed at which the companion travels | `6`
 `SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
@@ -235,3 +236,24 @@ Example:
   }
 ]
 ```
+
+# Shadow Properties
+The Shadow property contains several parameters, which modify the default shadow drawing.
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`OffsetX` | `false` | Offsets shadow on X axis | `0`
+`OffsetY` | `false` | Offsets shadow on Y axis | `0`
+`Scale` | `false` | Scale of shadow.  | `0`
+`Alpha` | `false` | The transparency of the shadow. 0 for transparent, 255 for fully opaque | `255`
+
+Example:
+```jsonc
+"Shadow": {
+  "OffsetX": 0,
+  "OffsetY": -16,
+  "Scale": 1,
+  "Alpha": 255
+}
+```
+
+Note: This example is moving the shadow up 16 pixels.
