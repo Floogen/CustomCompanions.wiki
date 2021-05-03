@@ -279,7 +279,7 @@ This pages has several examples of different companions I've put together to sho
 ```
 </details>
 
-### Wandering Chikcen [Using Game Assets | Flying]
+### Wandering Chicken [Using Game Assets | Flying]
 
 <details>
   <summary>companion.json</summary>
