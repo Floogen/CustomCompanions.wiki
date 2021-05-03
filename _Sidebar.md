@@ -1,6 +1,7 @@
 # Overview
 * [Creating a Basic Content Pack][basic]
 * [Creating an Advanced Content Pack][advanced]
+* [Adding Translations][translations]
 
 # Spawning
 * [Spawning a Companion via Map Tile][tile]
@@ -19,6 +20,7 @@
 
 [basic]: https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack
 [advanced]: https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack
+[translations]: https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations
 [rings]: https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack#linking-companions-to-rings
 [tile]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile
 [smapi]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI
