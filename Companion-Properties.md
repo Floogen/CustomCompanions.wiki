@@ -7,7 +7,7 @@ Property | Required | Description | Default
 `Shadow` | `false` | See [Shadow](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#shadow-properties). | `false`
 `EnableBreathing` | `false` | Set `true` to enable the breathing animation that villagers have.<br/> Note: Only applies while the companion is standing still. | `false`
 `TravelSpeed` | `false` | Speed at which the companion travels | `6`
-`SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `2`
+`SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) | `RANDOM`
 `SpawnOffsetX` | `false` | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
 `SpawnOffsetY` | `false` | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
 `MaxIdleDistance` | `false` | Determines how far away (in pixels)<sup>[3](#pixels)</sup> the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
