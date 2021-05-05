@@ -12,8 +12,8 @@ Property | Required | Description | Default
 `SpawnOffsetY` | `false` | Y offset (from player) of where to spawn <sup>[6](#offsetY)</sup> | `0`
 `MaxIdleDistance` | `false` | Determines how far away (in pixels)<sup>[3](#pixels)</sup> the companion can travel during idle behavior <sup>[7](#ignoreDistance)</sup> | `128`
 `MaxDistanceBeforeTeleport` | `false` | Determines how far away (in pixels)<sup>[3](#pixels)</sup> the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
-`DirectionChangeChanceWhileMoving` | `false` | Determines the chance of randomly changing directions while moving.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.007f`
-`DirectionChangeChanceWhileIdle` | `false` | Determines the chance of randomly changing directions while idle.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.1f`
+`DirectionChangeChanceWhileMoving` | `false` | Determines the chance of randomly changing directions while moving.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.007`
+`DirectionChangeChanceWhileIdle` | `false` | Determines the chance of randomly changing directions while idle.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.1`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `IdleBehavior` | `false` | [`"Nothing"`, `"Hover"`, `"Wander"`, `"Jumper"`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
