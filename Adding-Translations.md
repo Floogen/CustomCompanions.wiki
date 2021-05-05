@@ -1,5 +1,7 @@
 The framework supports i18n translations added via the content pack.
 
+It is recommended to read the [Stardew Valley's Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation) page on adding translations to content packs before proceeding.
+
 ## Adding i18n
 To add add i18n support to your Custom Companions content pack, you will need create a folder labelled `i18n` underneath your content pack's parent folder.
 
