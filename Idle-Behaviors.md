@@ -21,7 +21,7 @@ Property | Argument Name | Argument Order | Default Values
 `WANDER`<sup>[1](#wander)</sup> | `DashMultiplier`: Decimal value that influences the speed of the random dashes<br/>`MinTimeBetweenDash`: Minimum amount of milliseconds before the next dash occurs | `[DashMultiplier, MinTimeBetweenDash]` | `[1.0, 5000]`
 `JUMPER` | `Gravity`: Amount of gravity to apply.<br/>Requires negative value.<br/>`JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[Gravity, JumpScale, RandomJumpBoostMultiplier]` | `[-0.5, 10.0, 2.0]`
 
-1. <a name="wander">`WANDER` arguments are only supported for those of `Type` **Flying** .</a>
+1. <a name="wander">`WANDER` arguments are only supported for **Flying** `Type` companions.</a>
 
 # Examples
 `WANDER` Example:
