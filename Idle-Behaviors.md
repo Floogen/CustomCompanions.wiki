@@ -14,10 +14,10 @@ Property | Description
 
 ### Idle Arguments
 These behaviors can optionally be tweaked using `IdleArguments`. The arguments each `IdleBehavior` takes is as follows:
-Property | Argument Name | Argument Order
------------- | ------------- | -------------
-`NOTHING` | `N/A` | `N/A`
-`HOVER` | `HoverCycleTime`: Amount of milliseconds between max and min hover on Y axis | `[HoverCycleTime]`
+Property | Argument Name | Argument Order | Default Values
+------------ | ------------- | ------------- | -------------
+`NOTHING` | `N/A` | `N/A` | `N/A`
+`HOVER` | `Gravity`: Amount of gravity to apply. Requires negative value. | `[Gravity]`
 `WANDER` | `DashMultiplier`: Decimal value that influences the speed of the random dashes<br/>`MinTimeBetweenDash`: Minimum amount of milliseconds before the next dash occurs | `[DashMultiplier, MinTimeBetweenDash]`
 `JUMPER` | `JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[JumpScale, RandomJumpBoostMultiplier]`
 
