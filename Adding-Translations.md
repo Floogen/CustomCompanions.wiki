@@ -22,7 +22,7 @@ Example:
 
 Under the `i18n` folder, you will need to create the `default.json` file, which will hold the default keys and values of the translatable text.
 
-An example of a `default.json`
+An example of a `default.json`:
 ```jsonc
 {
   "example.translation.string": "Hello there!"
@@ -37,7 +37,11 @@ For more details on configuring the i18n files or adding translation, see the [S
 To use the translatable text, simply add the key's value to the supported properties values.
 
 For example, with the `InspectionDialogue` property within `companion.json`:
-
+```jsonc
+{
+  "InspectionDialogue": "example.translation.string"
+}
+```
 
 ## Currently Supported Properties
 These are the properties that are currently supported for i18n translations.
