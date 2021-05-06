@@ -14,6 +14,9 @@ Property | Required | Description | Default
 `MaxDistanceBeforeTeleport` | `false` | Determines how far away (in pixels)<sup>[3](#pixels)</sup> the companion can be before teleporting to its anchor <sup>[7](#ignoreDistance)</sup> | `512`
 `DirectionChangeChanceWhileMoving` | `false` | Determines the chance of randomly changing directions while moving.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.007`
 `DirectionChangeChanceWhileIdle` | `false` | Determines the chance of randomly changing directions while idle.<sup>[4](#mapBasedOnly)</sup> <br/>This value is checked every game tick, so a low value is recommended. | `0.1`
+`ChanceForHalting` | `false` | Determines the chance of halting / pausing movement while moving.<sup>[4](#mapBasedOnly)</sup> | `1.0`
+`MinHaltTime` | `false` | Minimum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `2000`
+`MaxHaltTime` | `false` | Maximum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `10000`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
 `IdleBehavior` | `false` | [`"Nothing"`, `"Hover"`, `"Wander"`, `"Jumper"`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
@@ -21,6 +24,7 @@ Property | Required | Description | Default
 `IsPrismatic` | `false` | Set `true` for the companion's colors to change like a Prismatic Slime.<br/>If Colors contains values, the companion will randomly be pick a color or prismatic. | `false`
 `Light` | `false` | See [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties). | `N/A`
 `Sounds` | `false` | See [Sound](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties). | `N/A`
+`Scale` | `true` | Affects the scale of how the sprite will appear in-game | `1.0`
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
