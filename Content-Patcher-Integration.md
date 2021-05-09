@@ -116,8 +116,10 @@ This is the dynamic token created by the framework to enable Content Patcher to 
 The token's structure is as follows:
 `{{PeacefulEnd.CustomCompanions/Companions:CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME}}`
 
-**Note:** The input value `CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME` should be the manifest unique ID of the Custom Companion content back, _not_ the Content Patcher manifest.
+**Note:** The input value `CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME` should be the manifest unique ID of the Custom Companion content pack, _not_ the Content Patcher manifest.
 
 ## Caveats
 When using Content Patcher to make changes to a companion's properties, there are a few things to keep in mind.
 
+#### Update rates
+The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field. However, if the Content Patcher content pack is utilizing `OnTimeChange`, there may be up to a 5 second delay before changes are detected. This is due to a lack of an asset change event to communicate when these changes occur, so changes must be manually detected at a set period.
