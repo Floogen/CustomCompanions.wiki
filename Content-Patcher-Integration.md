@@ -111,10 +111,12 @@ Example of a `content.json` with various conditions:
 
 Notice the `"Target"` property is set to: `{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}`
 
-This is the dynamic token created by the framework to enable Content Patcher to target a companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion.
+This is the dynamic token created by the framework to enable Content Patcher to target a companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion (from the [example pack](https://github.com/Floogen/CustomCompanions/blob/0808a6cce2b20d9d05d5470d7ddd345054835589/CustomCompanions/Examples/%5BCC%5D%20Example%20Pack/Companions/ExampleAlternativeWanderWalkingCow/companion.json#L2)).
 
 The token's structure is as follows:
 `{{PeacefulEnd.CustomCompanions/Companions:CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME}}`
+
+**Note:** The input value `CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME` should be the manifest unique ID of the Custom Companion content back, _not_ the Content Patcher manifest.
 
 ## Caveats
 When using Content Patcher to make changes to a companion's properties, there are a few things to keep in mind.
