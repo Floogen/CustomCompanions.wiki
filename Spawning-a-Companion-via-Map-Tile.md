@@ -33,3 +33,27 @@ You can also use [Content Patcher](https://github.com/Pathoschild/StardewMods/bl
    ]
 }
 ```
+
+When using Content Patcher, you can also clear the tile's property by setting it to `null`, which will despawn the associated companions the next time you re-enter the area. Additionally, if you change the companion's associated to the tile, it will despawn the old companion and respawn the new one on the next area reload.
+
+Example for clearing a tile of the **CustomCompanions** property (and despawning the associated companion):
+```json
+{
+   "Format": "1.22.0",
+   "Changes": [
+      {
+         "Action": "EditMap",
+         "Target": "Maps/Farm",
+         "MapTiles": [
+            {
+               "Position": { "X": 72, "Y": 15 },
+               "Layer": "Back",
+               "SetProperties": {
+                  "CustomCompanions": null
+               }
+            }
+         ]
+      },
+   ]
+}
+```
