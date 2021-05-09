@@ -109,4 +109,8 @@ Example of a `content.json` with various conditions:
 }
 ```
 
-You'll note the above example uses `"Update": "OnLocationChange, OnTimeChange"`.
+Notice the `"Target"` property is set to `"{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}"`. This is the dynamic token created by the framework to enable targeting a custom companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion.
+
+## Caveats
+When using Content Patcher to make changes to a companion's properties, there are a few things to keep in mind.
+
