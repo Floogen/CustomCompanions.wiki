@@ -122,4 +122,4 @@ The token's structure is as follows:
 When using Content Patcher to make changes to a companion's properties, there are a few things to keep in mind.
 
 #### Update rates
-The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field. However, if the Content Patcher content pack is utilizing `OnTimeChange`, there may be up to a 5 second delay before changes are detected. This is due to a lack of an asset change event, which is needed to communicate when these changes occur. As such, these changes must be manually detected at a set period.
+The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field. However, if the Content Patcher content pack is utilizing `OnTimeChange`, there may be up to a 5 second delay before changes are detected. This is due to a lack of an asset invalidation event, which is needed to communicate when these changes occur. As such, these changes must be manually detected at a set period.
