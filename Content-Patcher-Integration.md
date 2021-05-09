@@ -2,7 +2,7 @@
 
 Custom Companions integrates with Content Patcher by creating [dynamic tokens](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/extensibility.md#add-a-token) via Content Patcher's API. Through these tokens, you can modify a Custom Companion's properties and the changes will be applied while the game is running (according the content pack's [Update field](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#common-fields). This allows you to do things such as changing the companion's idle animation based on the current time or change its color based on the weather. All the [companion's properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties) are changeable via Content Patcher, except for the `Name` value.
 
-**Note:** Using Content Patcher along with Custom Companions requires a fair bit of understanding of both mods. Please make sure to read over the [Creating a Basic Content Pack](https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack) and Content Patcher's [Author Guide](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md) before proceeding.
+**Note:** Using Content Patcher along with Custom Companions requires a fair bit of understanding of both mods and this part of the Wiki assumes you are familiar with them. If you are not, please read over the [Creating a Basic Content Pack](https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack) and Content Patcher's [Author Guide](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md) before proceeding.
 
 ## Using Content Patcher
 To utilize Content Patcher, you'll need to first make a content pack for Content Patcher with a required dependency on Custom Companions.
@@ -27,3 +27,86 @@ An example `manifest.json` for a Content Patcher content pack:
   ]
 }
 ```
+
+### Making Property Changes
+To start making changes to the companion's properties, you'll need to create a `content.json` file. This file is utilized by Content Patcher to detect which changes the content pack wants to make.
+
+Example of a `content.json` with various conditions:
+```jsonc
+{
+  "Format": "1.22.0",
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}",
+      "Entries": {
+        "Companion": {
+          "InspectionDialogue": "{{Time}}",
+          "Colors": [
+            [
+              255,
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              198,
+              0,
+              255
+            ],
+            [
+              "{{Random:100, 200 |key={{Time}} }}",
+              198,
+              225,
+              130
+            ]
+          ],
+          "Light": {
+            "Color": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "Radius": 2.5,
+            "OffsetX": 8,
+            "OffsetY": 16,
+            "PulseSpeed": "{{Random:1000, 5000 |key={{Time}} }}",
+            "PulseMinRadius": 1
+          },
+          "IdleBehavior": "{{Random:Nothing, Wander |key={{Time}} }}",
+          "DownAnimation": {
+            "StartingFrame": 0,
+            "NumberOfFrames": 4,
+            "Duration": 100,
+            "IdleAnimation": {
+              "StartingFrame": "{{Random:0, 12 |key={{Time}} }}",
+              "NumberOfFrames": 1,
+              "Duration": 500
+            }
+          },
+          "TileSheetPath": "{{Random:Animals\\White Cow, Animals\\Brown Cow |key={{Time}} }}",
+          "Sounds": [
+            {
+              "SoundName": "cow",
+              "WhenToPlay": "Idle",
+              "Pitch": 1200,
+              "MinPitchRandomness": -200,
+              "MaxPitchRandomness": 201,
+              "TimeBetweenSound": 5000,
+              "ChanceOfPlaying": "{{Random:0, 1 |key={{Time}} }}"
+            }
+          ],
+          "EnableFarmerCollision": "{{Random:false, true |key={{Time}} }}",
+          "EnableShadow": "{{Random:false, true |key={{Time}} }}",
+          "TravelSpeed": "{{Random:1, 3 |key={{Time}} }}"
+        }
+      },
+      "Update": "OnLocationChange, OnTimeChange"
+    }
+  ]
+}
+```
+
+You'll note the above example uses `"Update": "OnLocationChange, OnTimeChange"`.
