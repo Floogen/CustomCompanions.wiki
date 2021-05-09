@@ -109,7 +109,7 @@ Example of a `content.json` with various conditions:
 }
 ```
 
-Notice the `"Target"` property is set to `"{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}"`.
+Notice the `"Target"` property is set to: `"{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}"`.
 
 This is the dynamic token created by the framework to enable targeting a custom companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion.
 
