@@ -6,7 +6,11 @@
 # Spawning
 * [Spawning a Companion via Map Tile][tile]
 * [Spawning a Companion via JA Rings][rings]
-* [Spawning a Companion via SMAPI][smapi]
+
+# SMAPI Commands
+* [Spawning a Companion][smapi_spawn]
+* [Reloading Companions][smapi_reload]
+* [Clearing Companions][smapi_clear]
 
 # Resources
 * [Examples][examples]
@@ -24,7 +28,9 @@
 [translations]: https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations
 [rings]: https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack#linking-companions-to-rings
 [tile]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile
-[smapi]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI
+[smapi_spawn]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI#spawning
+[smapi_reload]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI#reloading
+[smapi_clear]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-SMAPI#clearing
 [examples]: https://github.com/Floogen/CustomCompanions/wiki/Examples
 [behaviors]: https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors
 [animation]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties
