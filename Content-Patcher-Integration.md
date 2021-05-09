@@ -130,5 +130,6 @@ When modifying a companion's properties, it is important to remember that change
 For example:
 * You patch `ExampleAlternativeWanderWalkingCow` to be green at the farm and red at the desert.
 * You walk to the farm. The cow at the farm will be green, however the cow at the desert will also be green.
+* If you walk to the desert, the colors of both cows will be red.
 
 To work around this, it is recommended you create a Custom Companion for each location you wish to do conditional changes to.
