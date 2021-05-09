@@ -1,1 +1,4 @@
-TBF
+[Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#what-is-content-patcher) is a powerful tool which allows you to edit game / custom assets based on [various conditions](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-tokens-guide.md#conditions).
+
+Custom Companions integrates with Content Patcher by utilizing creating [dynamic tokens](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/extensibility.md#add-a-token) via Content Patcher's API. Through these tokens, you can modify a Custom Companion's companion.json file and the changes applied while the game is running. This allows you to do things such as changing the companion's idle animation based on the current time or change its color based on the weather. All the [companion's properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties) are changeable via Content Patcher, except for the `Name` value.
+
