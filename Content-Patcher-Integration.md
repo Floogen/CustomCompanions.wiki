@@ -109,12 +109,12 @@ Example of a `content.json` with various conditions:
 }
 ```
 
-Notice the `"Target"` property is set to: `"{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}"`
+Notice the `"Target"` property is set to: `{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}`
 
 This is the dynamic token created by the framework to enable Content Patcher to target a companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion.
 
 The token's structure is as follows:
-`"{{PeacefulEnd.CustomCompanions/Companions:CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME}}"`
+`{{PeacefulEnd.CustomCompanions/Companions:CUSTOM_COMPANION_MANIFEST_UNIQUE_ID.COMPANION_NAME}}`
 
 ## Caveats
 When using Content Patcher to make changes to a companion's properties, there are a few things to keep in mind.
