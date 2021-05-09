@@ -109,7 +109,7 @@ Example of a `content.json` with various conditions:
 }
 ```
 
-### The token
+### The Custom Companions token
 Notice the `"Target"` property is set to: `{{PeacefulEnd.CustomCompanions/Companions:ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow}}`
 
 This is the dynamic token created by the framework to enable Content Patcher to target a companion's property. In this particular example, the Custom Companion token is targeting the `ExampleAuthor.ExamplePack.ExampleAlternativeWanderWalkingCow` companion (from the [example pack](https://github.com/Floogen/CustomCompanions/blob/0808a6cce2b20d9d05d5470d7ddd345054835589/CustomCompanions/Examples/%5BCC%5D%20Example%20Pack/Companions/ExampleAlternativeWanderWalkingCow/companion.json#L2)).
