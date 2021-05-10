@@ -24,7 +24,8 @@ Property | Required | Description | Default
 `IsPrismatic` | `false` | Set `true` for the companion's colors to change like a Prismatic Slime.<br/>If Colors contains values, the companion will randomly be pick a color or prismatic. | `false`
 `Light` | `false` | See [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties). | `N/A`
 `Sounds` | `false` | See [Sound](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties). | `N/A`
-`Scale` | `true` | Affects the scale of how the sprite will appear in-game | `1.0`
+`AppearUnderwater ` | `false` | Causes the companion to appear under the water tile waving effect | `false`
+`Scale` | `false` | Affects the scale of how the sprite will appear in-game | `1.0`
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels | `N/A`
 `FrameSizeHeight` | `true` | Height of each frame / tile in pixels | `N/A`
 `TileSheetPath` | `false`<sup>[1](#tileSheetPath)</sup> | Required when using an existing game asset (e.g. Animals\\\Rabbit) | 
