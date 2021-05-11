@@ -125,7 +125,7 @@ When using Content Patcher to make changes to a companion's properties, there ar
 #### Update rates
 The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field. However, if the Content Patcher content pack is utilizing `OnTimeChange`, there may be up to a 5 second delay before changes are detected. This is due to a lack of an asset invalidation event, which is needed to communicate when these changes occur. As such, these changes must be manually detected at a set period.
 
-**Note:** If using an Update rate of `OnTimeChange` to patch a custom companion, you'll need to have the companion property `EnablePeriodicPatchCheck` set to `true`.
+**Note:** If using an Update rate of `OnTimeChange` to patch a custom companion, you'll need the companion property `EnablePeriodicPatchCheck` set to `true`.
 
 #### Shared properties
 When modifying a companion's properties, it is important to remember that changes are shared across all instances of that particular companion. This means if you do a change to a companion's color based on the player's location, you'll modify all instances of that companion across all locations to match the player's location.
