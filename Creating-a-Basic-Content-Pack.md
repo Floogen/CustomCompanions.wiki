@@ -5,7 +5,7 @@ It is also the foundation for the [advanced content packs](https://github.com/Fl
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
-3. Create a `Companions`, add it under the content pack's main folder.
+3. Create a `Companions` folder, add it under the content pack's main folder.
 4. Create a sub-folder under `Companions` with the name of the creature _with no spaces_.
 5. Create a `companion.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack#adding-companions).
 6. Optionally create a `companion.png` under the same sub-folder, if you're not using an existing game asset.
