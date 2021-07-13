@@ -1,7 +1,7 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | Name of the companion (Must not contain spaces) | `N/A`
-`Type` | `true` | `"Walking"`, `"Jumping"` or `"Flying"`<br/>(`Walking` and `Jumping` collides with objects) | `N/A`
+`Type` | `true` | `"Walking"`, `"Jumping"` or `"Flying"`<br/>See [Companion Types](https://github.com/Floogen/CustomCompanions/wiki/Companion-Types) for more details. | `N/A`
 `EnablePeriodicPatchCheck` | `false` | Set `true` to enable a periodic check for Content Patcher patches. <sup>[9](#contentPatcher)</sup><br/>Only required if doing patches with an Update rate of `OnTimeChange`. | `false`
 `EnableFarmerCollision` | `false` | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
 `EnableShadow` | `false` | Set `true` to enable a shadow under the the companion. <br/>Base size is relative to half the width of the companion. | `false`
