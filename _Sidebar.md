@@ -15,6 +15,7 @@
 
 # Resources
 * [Examples][examples]
+* [Companion Types][types]
 * [Idle Behaviors][behaviors]
 * [Companion Properties][properties]
   * [Animation Properties][animation]
@@ -34,6 +35,7 @@
 [smapi_reload]: https://github.com/Floogen/CustomCompanions/wiki/SMAPI-Commands#reloading
 [smapi_clear]: https://github.com/Floogen/CustomCompanions/wiki/SMAPI-Commands#clearing
 [examples]: https://github.com/Floogen/CustomCompanions/wiki/Examples
+[types]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Types
 [behaviors]: https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors
 [animation]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties
 [color]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#color-properties
