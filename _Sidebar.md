@@ -1,7 +1,7 @@
 # Overview
 * [Creating a Basic Content Pack][basic]
 * [Creating an Advanced Content Pack][advanced]
-* [Using Content Patcher Integration][content_patcher]
+* [Content Patcher Integration][content_patcher]
 * [Adding Translations][translations]
 
 # Spawning
