@@ -24,6 +24,10 @@ Property | Required | Description | Default
 `DespawnOnTile ` | `false` | Despawns the companion once they reach the tile coordinates specified.<sup>[4](#mapBasedOnly)</sup> | `[]`
 `DespawnOnTimer ` | `false` | Despawns the companion once they have existed for the specified amount of milliseconds.<sup>[4](#mapBasedOnly)</sup> | `-1`
 `Respawn` | `false` | Determines if the companion will respawn upon a player re-entering the map.<sup>[4](#mapBasedOnly)</sup><br/>Only applies to companions that have been despawned. | `false`
+`CollisionPositionX` | `false` | X-offset for collision box.<sup>[4](#mapBasedOnly)</sup> | `0`
+`CollisionPositionY` | `false` | Y-offset for collision box.<sup>[4](#mapBasedOnly)</sup> | `0`
+`CollisionPositionHeight` | `false` | Manual override of the collision box's height.<sup>[4](#mapBasedOnly)</sup><br/>Leave blank to use the game's default collision box based on sprite size. | `0`
+`CollisionPositionWidth` | `false` | Manual override of the collision box's width.<sup>[4](#mapBasedOnly)</sup><br/>Leave blank to use the game's default collision box based on sprite size. | `0`
 `Colors` | `false` | List of colors to overlay on the sprite. One is picked at random when spawned.<br>See [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors-properties) for more details. | `N/A`
 `IsPrismatic` | `false` | Set `true` for the companion's colors to change like a Prismatic Slime.<br/>If Colors contains values, the companion will randomly be pick a color or prismatic. | `false`
 `Light` | `false` | See [Light](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties). | `N/A`
