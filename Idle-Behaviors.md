@@ -9,6 +9,12 @@ Property | Description
 `HOVER` | Will move up and down slightly on the Y axis
 `WANDER` | Will dash around sporadically on the X and Y axis
 `JUMPER` | Will randomly jump around
+`PACING`<sup>[1](#mapBasedOnly)</sup> | Will walk back and forth on X and / or Y axis for a certain amount of tiles or until collision
+`WALK_SQUARE`<sup>[1](#mapBasedOnly)</sup> | Will walk in a square based on given width and height of tiles
+`FOLLOW`<sup>[1](#mapBasedOnly)</sup> | Will follow a player for X amount of tiles from the companion's spawn point
+`SIMPLE_PATH`<sup>[1](#mapBasedOnly)</sup> | Will path towards a given X, Y tile coordinate.<br/>Once the destination is reached, the companion will path back to the starting point.
+
+1. <a name="mapBasedOnly">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
 
 <br/>
 
@@ -20,6 +26,10 @@ Property | Argument Name | Argument Order | Default Values
 `HOVER` | `Gravity`: Amount of gravity to apply.<br/>Requires negative value. | `[Gravity]` | `[-0.5]`
 `WANDER`<sup>[1](#wander)</sup> | `DashMultiplier`: Decimal value that influences the speed of the random dashes<br/>`MinTimeBetweenDash`: Minimum amount of milliseconds before the next dash occurs | `[DashMultiplier, MinTimeBetweenDash]` | `[1.0, 5000]`
 `JUMPER` | `Gravity`: Amount of gravity to apply.<br/>Requires negative value.<br/>`JumpScale`: Decimal value that determines the scale of the jump<br/>`RandomJumpBoostMultiplier`: Decimal value that determines the scale of the random boost jump  | `[Gravity, JumpScale, RandomJumpBoostMultiplier]` | `[-0.5, 10.0, 2.0]`
+`PACING` | `X-Axis Tiles`: Amount of tiles on the X-Axis to move<br/>`Y-Axis Tiles`: Amount of tiles on the Y-Axis to move | `[X-Axis Tiles, Y-Axis Tiles]` | `[5, 0]`
+`WALK_SQUARE` | `Square Width`: Amount of tiles on the X-Axis to move<br/>`Square Height`: Amount of tiles on the Y-Axis to move | `[Square Width, Square Height]` | `[2, 2]`
+`FOLLOW` | `Tile Radius`: Amount of tiles from spawn point to attempt to follow a player | `[Tile Radius]` | `[5]`
+`SIMPLE_PATH` | `X Tile Coordinate`: The coordinate of the destination tile on the X-Axis<br/>`Y Tile Coordinate`: The coordinate of the destination tile on the Y-Axis<br/>`Wait Time`: Time in milliseconds to wait before pathing back to the starting point. | `[X Tile Coordinate, Y Tile Coordinate, Wait Time]` | `[SPAWN_TILE.X, SPAWN_TILE.Y, 5000]`
 
 1. <a name="wander">`WANDER` arguments are only supported for **Flying** `Type` companions.</a>
 
