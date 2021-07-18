@@ -19,7 +19,7 @@ Property | Required | Description | Default
 `MinHaltTime` | `false` | Minimum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `2000`
 `MaxHaltTime` | `false` | Maximum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `10000`
 `InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
-`IdleBehavior` | `false` | [`"Nothing"`, `"Hover"`, `"Wander"`, `"Jumper"`] <br/>Determines how the companion acts while idle ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
+`IdleBehavior` | `false` | Determines how the companion acts while idle (See [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
 `Colors` | `false` | List of colors to overlay on the sprite. One is picked at random when spawned.<br>See [Colors](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#colors-properties) for more details. | `N/A`
 `IsPrismatic` | `false` | Set `true` for the companion's colors to change like a Prismatic Slime.<br/>If Colors contains values, the companion will randomly be pick a color or prismatic. | `false`
