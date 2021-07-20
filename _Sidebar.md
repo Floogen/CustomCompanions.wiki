@@ -23,6 +23,9 @@
   * [Light Property][light]
   * [Sounds Property][sounds]
   * [Shadow Property][shadow]
+  * [Portrait Property][portrait]
+  * [Overhead Texts][overhead-texts]
+  * [Update Properties][update-properties]
 * [Frequently Asked Questions][faq]
 
 [basic]: https://github.com/Floogen/CustomCompanions/wiki/Creating-a-Basic-Content-Pack
@@ -42,5 +45,8 @@
 [light]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#light-properties
 [sounds]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#sounds-properties
 [shadow]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#shadow-properties
+[portrait]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#portrait-properties
+[overhead-texts]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#overhead-texts
+[update-properties]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#update-properties
 [properties]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties
 [faq]: https://github.com/Floogen/CustomCompanions/wiki/FAQ
