@@ -48,3 +48,4 @@ For example, with the `InspectionDialogue` property within `companion.json`:
 ## Currently Supported Properties
 These are the properties that are currently supported for i18n translations.
 * `InspectionDialogue`
+* `OverheadTexts`
