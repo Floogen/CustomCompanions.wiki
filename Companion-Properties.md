@@ -18,7 +18,11 @@ Property | Required | Description | Default
 `ChanceForHalting` | `false` | Determines the chance of halting / pausing movement while moving.<sup>[4](#mapBasedOnly)</sup> | `1.0`
 `MinHaltTime` | `false` | Minimum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `2000`
 `MaxHaltTime` | `false` | Maximum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `10000`
-`InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | 
+`InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | `""`
+`Portrait` | `false` | Displays a portrait if `InspectionDialogue` is used.<sup>[4](#mapBasedOnly)</sup><br/>Requires a `portrait.png` file under the companion folder. <br/>See [Portrait](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#portrait-properties) for more details. | `"N/A`
+`OverheadTextCheckInterval` | `false` | Amount of milliseconds before attempting to display overhead text <sup>[4](#mapBasedOnly)</sup><br/> | `5000`
+`OverheadTextChance ` | `false` | Chance of text appearing overhead after reaching the `OverheadTextCheckInterval` <sup>[4](#mapBasedOnly)</sup><br/> | `0.5`
+`OverheadTexts ` | `false` | List of overhead texts to display over the companion <sup>[4](#mapBasedOnly)</sup><br/> See [Overhead Texts](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#overhead-texts) | `N/A`
 `IdleBehavior` | `false` | Determines how the companion acts while idle (See [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
 `DespawnOnTile ` | `false` | Despawns the companion once they reach the tile coordinates specified.<sup>[4](#mapBasedOnly)</sup> | `[]`
@@ -42,6 +46,8 @@ Property | Required | Description | Default
 `DownAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving downwards.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `LeftAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving left.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `RightAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving right.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
+`MinTilesForNearby` | `false` | A radius of tiles that the player must be within before the companion uses the `UpdateWhenPlayerNearby` property.<sup>[4](#mapBasedOnly)</sup> | `1`
+`UpdateWhenPlayerNearby` | `false` | Replaces the current model with a given model.<sup>[4](#mapBasedOnly)</sup><br/> See [Update Properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#update-properties) | `N/A`
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) section for more details.</a>
@@ -276,3 +282,123 @@ Example:
 ```
 
 Note: This example is moving the shadow up 16 pixels.
+
+# Portrait Properties
+The `Portrait` property contains several parameters, which modify the drawn portrait.
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`FrameSizeWidth` | `true` | Width of each frame / tile in pixels. | `64`
+`FrameSizeHeight` | `true` | Height of each frame / tile in pixels. | `64`
+`FrameIndex` | `false` | Index of the selected portrait based on `FrameSizeWidth`x`FrameSizeHeight`. | `0`
+`PortraitDisplayName ` | `false` | Overrides the companion's property name to display something different. | `COMPANION_NAME`
+
+Example:
+```jsonc
+"InspectionDialogue": "Hello!",
+"Portrait": {
+  "PortraitDisplayName": "Murphy",
+  "FrameSizeWidth": 64,
+  "FrameSizeHeight": 64,
+  "FrameIndex": 0
+}
+```
+
+Additionally, the `Portrait` property requires a `portrait.png` file under the companion folder:
+```
+[CC] Basic Template Pack
+├── manifest.json
+│
+└── Companions
+    ├── ExampleCompanionUsingCustomAssetWithPortrait
+    │   ├── companion.json
+    │   ├── companion.png
+    │   └── portrait.png
+    │
+    └── ExampleCompanionUsingGameAssetWithPortrait
+        ├── companion.json
+        └── portrait.png
+```
+
+Note: The `Portrait` property only works if `InspectionDialogue` is set on the companion.
+
+# Overhead Texts
+The `OverheadTexts` property accepts a list of Sound objects, which themselves contains several parameters.
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Text` | `true` | Text to display overhead. This property [supports translations](https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations#using-i18n) | `""`
+`ChanceWeight` | `false` | Chance of being selected from `OverheadTexts` list | `1.0`
+`TextLifetime` | `false` | The amount of milliseconds the text will appear overhead  | `3000`
+
+Example:
+```jsonc
+"OverheadTexts": [
+  {
+    "Text": "Example Text Here!",
+    "ChanceWeight": 0.5,
+    "TextLifetime": 3000
+  },
+  {
+    "Text": "01101001 00100000 01101000 01100001 01110110 01100101 00100000 01101110 01101111 00100000 01101101 01101111 01110101 01110100 01101000 00100000 01100001 01101110 01100100 00100000 01101001 00100000 01101101 01110101 01110011 01110100 00100000 01110011 01100011 01110010 01100101 01100001 01101101",
+    "ChanceWeight": 0.1,
+    "TextLifetime": 5000
+  },
+  {
+    "Text": "example.translation.string", // Example of using a i18n key
+    "ChanceWeight": 0.5,
+    "TextLifetime": 3000
+  }
+]
+```
+
+# Update Properties
+### UpdateWhenPlayerNearby
+The `UpdateWhenPlayerNearby` property takes a companion model and replaces the current companion with it, once a player has reached within the radius specified in the `MinTilesForNearby` property.
+
+**Note: The model replacing the old companion must have all the required companion properties (e.g. Name, Type, etc.).**
+
+Example:
+```jsonc
+{
+  "Name": "ExampleUpdateWhenPlayerNearbyCompanion",
+  "Type": "Walking", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
+  "TravelSpeed": 4, // Speed at which the companion follows the player
+  "SpawnOffsetX": 0, // X offset (from player) of where to spawn | Note: Negative values will spawn to left of player, positive will spawn to right of player
+  "SpawnOffsetY": 0, // Y offset (from player) of where to spawn | Note: Negative values will spawn above player head, positive will spawn below player head
+  "IdleBehavior": "Nothing", // Optional parameter, determines how the companion acts while idle | Options: [Nothing, Hover, Wander]
+
+  "FrameSizeWidth": 16, // Width of each frame / tile in pixels | Default is 16
+  "FrameSizeHeight": 24, // Height of each frame / tile in pixels | Default is 16
+  "TileSheetPath": "Characters\\Monsters\\Rock Crab",
+
+  "UniformAnimation": {
+    "StartingFrame": 0, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+    "NumberOfFrames": 1, // Number of frames to play (including the StartingFrame) in sequential order 
+    "Duration": 50 // Duration of each frame in milliseconds
+  },
+
+  "MinTilesForNearby": 1,
+  "UpdateWhenPlayerNearby": {
+    "Name": "ExampleUpdateWhenPlayerNearbyCompanion",
+    "Type": "Walking", // Can either be Walking or Flying | Walking has collision with objects, flying has no collision
+    "TravelSpeed": 4, // Speed at which the companion follows the player
+    "MaxHaltTime": 1000,
+    "SpawnOffsetX": 0, // X offset (from player) of where to spawn | Note: Negative values will spawn to left of player, positive will spawn to right of player
+    "SpawnOffsetY": 0, // Y offset (from player) of where to spawn | Note: Negative values will spawn above player head, positive will spawn below player head
+    "MaxIdleDistance": -1,
+    "MaxDistanceBeforeTeleport": -1,
+    "DespawnOnTile": [ 7, 8, 0 ],
+    "IdleBehavior": "Simple_Path",
+    "IdleArguments": [ 7, 8, 0 ],
+
+    "FrameSizeWidth": 16, // Width of each frame / tile in pixels | Default is 16
+    "FrameSizeHeight": 24, // Height of each frame / tile in pixels | Default is 16
+    "TileSheetPath": "Characters\\Monsters\\Rock Crab",
+
+    "UniformAnimation": {
+      "StartingFrame": 1, // The index of the first frame for this animation (e.g. 0 is the up most left tile in companion.png)
+      "NumberOfFrames": 3, // Number of frames to play (including the StartingFrame) in sequential order 
+      "Duration": 50 // Duration of each frame in milliseconds
+    }
+  }
+}
+```
