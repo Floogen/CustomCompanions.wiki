@@ -8,3 +8,6 @@ Property | Description
 `Walking` | Has collision.
 `Jumping` | Has collision and forces [Dust Sprite-like](https://stardewvalleywiki.com/Dust_Sprite) jumping movement.
 `Flying` | No collision.
+
+
+**Note:** Custom Companions that have collision are affected by the [NPCBarrier](https://stardewvalleywiki.com/Modding:Maps#Tile_properties_2) Back tile property.
