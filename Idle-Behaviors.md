@@ -9,12 +9,13 @@ Property | Description
 `HOVER` | Will move up and down slightly on the Y axis
 `WANDER` | Will dash around sporadically on the X and Y axis
 `JUMPER` | Will randomly jump around
-`PACING`<sup>[1](#mapBasedOnly)</sup> | Will walk back and forth on X and / or Y axis for a certain amount of tiles or until collision
+`PACING`<sup>[1](#mapBasedOnly)</sup> <sup>[2](#doorBehavior)</sup> | Will walk back and forth on X and / or Y axis for a certain amount of tiles or until collision
 `WALK_SQUARE`<sup>[1](#mapBasedOnly)</sup> | Will walk in a square based on given width and height of tiles
 `FOLLOW`<sup>[1](#mapBasedOnly)</sup> | Will follow a player for X amount of tiles from the companion's spawn point
-`SIMPLE_PATH`<sup>[1](#mapBasedOnly)</sup> | Will path towards a given X, Y tile coordinate.<br/>Once the destination is reached, the companion will path back to the starting point.
+`SIMPLE_PATH`<sup>[1](#mapBasedOnly)</sup> <sup>[2](#doorBehavior)</sup> | Will path towards a given X, Y tile coordinate.<br/>Once the destination is reached, the companion will path back to the starting point.
 
 1. <a name="mapBasedOnly">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
+2. <a name="doorBehavior">This behavior handles opening doors once approached, assuming the companion can path through the door.</a>
 
 <br/>
 
@@ -29,7 +30,7 @@ Property | Argument Name | Argument Order | Default Values
 `PACING` | `X-Axis Tiles`: Amount of tiles on the X-Axis to move<br/>`Y-Axis Tiles`: Amount of tiles on the Y-Axis to move | `[X-Axis Tiles, Y-Axis Tiles]` | `[5, 0]`
 `WALK_SQUARE` | `Square Width`: Amount of tiles on the X-Axis to move<br/>`Square Height`: Amount of tiles on the Y-Axis to move | `[Square Width, Square Height]` | `[2, 2]`
 `FOLLOW` | `Tile Radius`: Amount of tiles from spawn point to attempt to follow a player | `[Tile Radius]` | `[5]`
-`SIMPLE_PATH` | `X Tile Coordinate`: The coordinate of the destination tile on the X-Axis<br/>`Y Tile Coordinate`: The coordinate of the destination tile on the Y-Axis<br/>`Wait Time`: Time in milliseconds to wait before pathing back to the starting point. | `[X Tile Coordinate, Y Tile Coordinate, Wait Time]` | `[SPAWN_TILE.X, SPAWN_TILE.Y, 5000]`
+`SIMPLE_PATH` | `X Tile Coordinate`: The coordinate of the destination tile on the X-Axis<br/>`Y Tile Coordinate`: The coordinate of the destination tile on the Y-Axis<br/>`Wait Time`: Time in milliseconds to wait before pathing back to the starting point<br/>`Stop At Destination`: Determines if the companion returns to their spawn point after reaching the destination coordinates.<br/>Use 1 for true and 0 for false. | `[X Tile Coordinate, Y Tile Coordinate, Wait Time, Stop At Destination]` | `[SPAWN_TILE.X, SPAWN_TILE.Y, 5000, 0]`
 
 1. <a name="wander">`WANDER` arguments are only supported for **Flying** `Type` companions.</a>
 
