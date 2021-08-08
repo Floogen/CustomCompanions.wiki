@@ -67,7 +67,7 @@ After creating the `Companions` folder you'll want to create a sub-folder **for 
 ```
 &nbsp;
 ## Adding companions
-To add a companion to your content pack, the framework requires a `companion.json` under each sub-folder of Companions.
+To add a companion to your content pack, the framework requires a `companion.json` under each sub-folder of `Companions`.
 
 For example: 
 ```
