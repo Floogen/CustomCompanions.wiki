@@ -49,7 +49,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Custom Companions [found here]().
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Custom Companions [found here](https://github.com/Floogen/CustomCompanions/blob/136bd675fcacab23210ffa58064858c490d1e8b6/CustomCompanions/Properties/AssemblyInfo.cs#L35).
 
 &nbsp;
 # Creating Companions
