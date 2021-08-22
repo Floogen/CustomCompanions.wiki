@@ -58,7 +58,8 @@ Property | Required | Description | Default
 7. <a name="ignoreDistance">If set to `-1`, it will be treated as no limit.</a>
 8. <a name="directionalAnimation">Only required if **not** using `UniformAnimation`. Requires all four directional (UpAnimation, RightAnimation, etc.) when used.</a>
 9. <a name="contentPatcher">The framework will always check for Content Patcher patches when changing locations. This field is only needed if you are doing a patch with an Update rate of `OnTimeChange` against a companion.</a>
-10. <a name="collision">Sprites larger than 16x32 may require utilizing these properties, if the companion is required to path through tight corridors (such as doors).</a>
+10. <a name="collision">Sprites larger than 16x32 may require utilizing these properties, if the companion is required to path through tight corridors (such as doors).</a><br/>
+    a. See [ExampleWalkerSimplePathTest](https://github.com/Floogen/CustomCompanions/blob/stable/CustomCompanions/Examples/%5BCC%5D%20Example%20Pack/Companions/ExampleWalkerSimplePathTest/companion.json#L19) (which uses a cow sprite) for reference in overriding collision properties.<br/>
 
 # Animation Properties
 The Animation properties consist of several different objects.
