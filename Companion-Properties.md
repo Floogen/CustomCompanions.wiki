@@ -178,6 +178,7 @@ Property | Required | Description | Default
 
 ## IdleAnimation
 `IdleAnimation` is an optional object that can be added under any Animation object (`UniformAnimation`, `UpAnimation`, etc.) to add animations that will play when the companion is not moving.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `StartingFrame` | `true` | Index of the first frame for this animation | `N/A`
@@ -216,6 +217,7 @@ Example:
 
 # Light Properties
 The Light property contains several parameters, many of which are optional.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Color` | `true` | RGBA color of the light | `N/A`
@@ -239,6 +241,7 @@ Example:
 
 # Sounds Properties
 The Sounds property accepts a list of Sound objects, which themselves contains several parameters.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `SoundName` | `true` | Name of in-game sound (see the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0Rc9BwQsj3h6sjyo/edit#gid=239695361))  | `N/A`
@@ -266,6 +269,7 @@ Example:
 
 # Shadow Properties
 The Shadow property contains several parameters, which modify the default shadow drawing.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `OffsetX` | `false` | Offsets shadow on X axis | `0`
@@ -287,6 +291,7 @@ Note: This example is moving the shadow up 16 pixels.
 
 # Portrait Properties
 The `Portrait` property contains several parameters, which modify the drawn portrait.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `FrameSizeWidth` | `true` | Width of each frame / tile in pixels. | `64`
@@ -325,6 +330,7 @@ Note: The `Portrait` property only works if `InspectionDialogue` is set on the c
 
 # Overhead Texts
 The `OverheadTexts` property accepts a list of Sound objects, which themselves contains several parameters.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Text` | `true` | Text to display overhead. This property [supports translations](https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations#using-i18n) | `""`
