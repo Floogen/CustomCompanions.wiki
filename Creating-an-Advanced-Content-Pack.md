@@ -60,6 +60,7 @@ Underneath the `Object` folder, create an `object.json` file. It should look som
 If you have experience with Json Assets, you'll notice the `Companions` property is something that isn't usually included in an `object.json` file. This is the property Custom Companions uses to link the ring to the content pack's companions.
 
 The following properties are required on each `object.json` you add to a Custom Companion content pack:
+
 Property | Description
 ------------ | -------------
 `Name` | Should follow this format: `"AuthorName.Rings.ExampleRing"`
