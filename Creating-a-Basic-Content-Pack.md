@@ -84,6 +84,7 @@ For example:
 The file `companion.json` determines the name, type, animation and behavior of the companion. There are _a lot_ properties, but most of them are optional. A [full list of properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties) is available, with details on what each one property does. 
 
 Here's a brief overview of the required properties for a bare minimum `companion.json`:
+
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the companion (Must not contain spaces) | `N/A`
