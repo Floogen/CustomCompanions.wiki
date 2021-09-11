@@ -5,6 +5,7 @@ The `Type` is a required property that defines how a companion behaves while mov
 **Additional Note:** Custom Companions that have collision are affected by the [NPCBarrier](https://stardewvalleywiki.com/Modding:Maps#Tile_properties_2) Back tile property.
 
 These are the current supported `Types` values:
+
 Property | Description
 ------------ | -------------
 `Walking` | Has collision.
