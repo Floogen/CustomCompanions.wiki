@@ -26,6 +26,7 @@ Property | Required | Description | Default
 `OverheadTexts ` | `false` | List of overhead texts to display over the companion <sup>[4](#mapBasedOnly)</sup><br/> See [Overhead Texts](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#overhead-texts) | `N/A`
 `IdleBehavior` | `false` | Determines how the companion acts while idle (See [Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors)) | `"Nothing"`
 `IdleArguments` | `false` | Array of values used by IdleBehavior ([Idle Behaviors](https://github.com/Floogen/CustomCompanions/wiki/Idle-Behaviors#idle-arguments)) | `[]`
+`TargetNpcName` | `false` | Forces `FOLLOW` type companions to follow a specific NPC, player or companion by that name.<sup>[4](#mapBasedOnly)</sup> | `N/A`
 `DespawnOnTile ` | `false` | Despawns the companion once they reach the tile coordinates specified.<sup>[4](#mapBasedOnly)</sup> | `[]`
 `DespawnOnTimer ` | `false` | Despawns the companion once they have existed for the specified amount of milliseconds.<sup>[4](#mapBasedOnly)</sup> | `-1`
 `Respawn` | `false` | Determines if the companion will respawn upon a player re-entering the map.<sup>[4](#mapBasedOnly)</sup><br/>Only applies to companions that have been despawned. | `false`
