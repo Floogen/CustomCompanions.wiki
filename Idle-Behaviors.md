@@ -12,7 +12,7 @@ Property | Description
 `JUMPER` | Will randomly jump around
 `PACING`<sup>[1](#mapBasedOnly)</sup> <sup>[2](#doorBehavior)</sup> | Will walk back and forth on X and / or Y axis for a certain amount of tiles or until collision
 `WALK_SQUARE`<sup>[1](#mapBasedOnly)</sup> | Will walk in a square based on given width and height of tiles
-`FOLLOW`<sup>[1](#mapBasedOnly)</sup> | Will follow a player, NPC or another companion for X amount of tiles from the companion's spawn point
+`FOLLOW`<sup>[1](#mapBasedOnly)</sup> | Will follow a player, NPC or another companion for X amount of tiles from the companion's spawn point. Can use the `TargetNpcName` property to limit the companion to only follow an entity with the specified name.
 `SIMPLE_PATH`<sup>[1](#mapBasedOnly)</sup> <sup>[2](#doorBehavior)</sup> | Will path towards a given X, Y tile coordinate.<br/>Once the destination is reached, the companion will path back to the starting point.
 
 1. <a name="mapBasedOnly">Only usable on map-based spawns. Companions that follow the player ignore this setting.</a>
