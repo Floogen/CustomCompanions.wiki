@@ -332,7 +332,7 @@ Additionally, the `Portrait` property requires a `portrait.png` file under the c
 Note: The `Portrait` property only works if `InspectionDialogue` is set on the companion.
 
 # Overhead Texts
-The `OverheadTexts` property accepts a list of Sound objects, which themselves contains several parameters.
+The `OverheadTexts` property accepts a list of Overhead objects, which themselves contains several parameters.
 
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
