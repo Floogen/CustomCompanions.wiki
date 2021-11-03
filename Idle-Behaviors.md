@@ -55,8 +55,8 @@ Property | Argument Name | Argument Order | Default Values
   "TileSheetPath": "Characters\\Monsters\\Bat",
 
   "UniformAnimation": {
-    "StartingFrame": 0
-    "NumberOfFrames": 4
+    "StartingFrame": 0,
+    "NumberOfFrames": 4,
     "Duration": 50
   }
 }
