@@ -9,6 +9,7 @@ Property | Required | Description | Default
 `EnableShadow` | `false` | Set `true` to enable a shadow under the the companion. <br/>Base size is relative to half the width of the companion. | `false`
 `Shadow` | `false` | See [Shadow](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#shadow-properties). | `false`
 `EnableBreathing` | `false` | Set `true` to enable the breathing animation that villagers have.<br/> Note: Only applies while the companion is standing still. | `false`
+`EnableEventAppearance` | `false` | Set `true` to enable the companion to appear during an event <sup>[4](#mapBasedOnly)</sup> | `false`
 `TravelSpeed` | `false` | Speed at which the companion travels | `6`
 `SpawnDirection` | `false` | The direction the companion faces when first spawned (0 is up, 1 is right, etc.) <br/>Will randomly pick a direction if this field is not given. | `RANDOM`
 `SpawnOffsetX` | `false` | X offset (from player) of where to spawn <sup>[5](#offsetX)</sup> | `0`
