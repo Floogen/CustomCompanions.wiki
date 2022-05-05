@@ -3,7 +3,7 @@ Property | Required | Description | Default
 `Name` | `true` | Name of the companion (Must not contain spaces) | `N/A`
 `Type` | `true` | `"Walking"`, `"Jumping"` or `"Flying"`<br/>See [Companion Types](https://github.com/Floogen/CustomCompanions/wiki/Companion-Types) for more details. | `N/A`
 `EnableSpawnAtDayStart` | `false` | Set `true` to force the companion to be spawned at the start of the day, rather than being spawned on warping to a new location. <sup>[4](#mapBasedOnly)</sup> | `false`
-`EnablePeriodicPatchCheck` | `false` | Set `true` to enable a periodic check for Content Patcher patches. <sup>[9](#contentPatcher)</sup><br/>Only required if doing patches with an Update rate of `OnTimeChange`. | `false`
+`EnablePeriodicPatchCheck` | `false` | [Obsolete with v2.3+] Set `true` to enable a periodic check for Content Patcher patches. <sup>[9](#contentPatcher)</sup><br/>Only required if doing patches with an Update rate of `OnTimeChange`. | `false`
 `EnableFarmerCollision` | `false` | Set `true` to enable collision with players <sup>[4](#mapBasedOnly)</sup> | `false`
 `EnableCharacterCollision` | `true` | Set `false` to disable collision with NPCs or other companions.<sup>[4](#mapBasedOnly)</sup> | `false`
 `EnableShadow` | `false` | Set `true` to enable a shadow under the the companion. <br/>Base size is relative to half the width of the companion. | `false`
