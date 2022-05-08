@@ -52,6 +52,8 @@ Property | Required | Description | Default
 `RightAnimation` | `true`<sup>[8](#directionalAnimation)</sup> | Animation played when moving right.<br/> See [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) | `N/A`
 `MinTilesForNearby` | `false` | A radius of tiles that the player must be within before the companion uses the `UpdateWhenPlayerNearby` property.<sup>[4](#mapBasedOnly)</sup> | `1`
 `UpdateWhenPlayerNearby` | `false` | Replaces the current model with a given model.<sup>[4](#mapBasedOnly)</sup><br/> See [Update Properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#update-properties) | `N/A`
+`MinTilesForAway` | `false` | A radius of tiles that the player must be outside of before the companion uses the `ResetWhenPlayerAway` property.<sup>[4](#mapBasedOnly)</sup> | `1`
+`ResetWhenPlayerAway` | `false` | Resets the model if it was replaced via `UpdateWhenPlayerNearby`.<sup>[4](#mapBasedOnly)</sup><br/> See [Update Properties](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#update-properties) | `N/A`
 
 1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
 2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animation](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) section for more details.</a>
@@ -414,3 +416,8 @@ Example:
   }
 }
 ```
+
+### ResetWhenPlayerAway
+The `ResetWhenPlayerAway` property resets the companion back to its previous model (if changed via `UpdateWhenPlayerNearby`), once a player is outside the radius specified in the `MinTilesForAway` property.
+
+**Note: This property only works if `UpdateWhenPlayerNearby` was previously used.**
