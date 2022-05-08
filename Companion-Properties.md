@@ -137,6 +137,8 @@ Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` | `true` <sup>[1](#frameValues)</sup> | Index of the frame | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of the frame in milliseconds | `N/A`
+`Flip` | `false` <sup>[1](#frameValues)</sup> | Flips the sprite horizontally | `N/A`
+`PlayOnlyOnce` | `false` <sup>[1](#frameValues)</sup> | If true, this frame will only play once | `N/A`
 
 <br/>
 
@@ -418,6 +420,6 @@ Example:
 ```
 
 ### ResetWhenPlayerAway
-The `ResetWhenPlayerAway` property resets the companion back to its previous model (if changed via `UpdateWhenPlayerNearby`), once a player is outside the radius specified in the `MinTilesForAway` property.
+The `ResetWhenPlayerAway` property resets the companion back to its previous model, once a player is outside the radius specified in the `MinTilesForAway` property.
 
 **Note: This property only works if `UpdateWhenPlayerNearby` was previously used.**
