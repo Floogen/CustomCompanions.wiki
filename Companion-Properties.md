@@ -137,8 +137,8 @@ Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` | `true` <sup>[1](#frameValues)</sup> | Index of the frame | `N/A`
 `Duration` | `true` <sup>[1](#frameValues)</sup> | Duration of the frame in milliseconds | `N/A`
-`Flip` | `false` <sup>[1](#frameValues)</sup> | Flips the sprite horizontally | `N/A`
-`PlayOnlyOnce` | `false` <sup>[1](#frameValues)</sup> | If true, this frame will only play once | `N/A`
+`Flip` | `false` | Flips the sprite horizontally | `N/A`
+`PlayOnlyOnce` | `false` | If true, this frame will only play once | `N/A`
 
 <br/>
 
