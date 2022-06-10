@@ -31,7 +31,7 @@ An example `manifest.json` for a Content Patcher content pack:
 ### Making Property Changes
 To start making changes to the companion's properties, you'll need to create a `content.json` file. This file is utilized by Content Patcher to detect which changes the content pack wants to make.
 
-**Note:** Custom Companion patches expect Content Patcher patches to utilize the `Entries` field. You are **not** required to pass over the whole Custom Companion model, you only need to specify which values you would like changed.
+**Note:** Custom Companion patches expect Content Patcher patches to utilize the `Entries` field. You are **not** required to pass over the whole Custom Companion model, you only need to specify which properties you would like changed.
 
 Example of a `content.json` with various conditions:
 ```jsonc
