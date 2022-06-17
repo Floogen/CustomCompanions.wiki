@@ -6,6 +6,9 @@ To do so, you need to add the custom property **CustomCompanions** to a **back**
 
 Here's an example: `Spawn 1 ExampleAuthor.ExamplePack.ExampleAlternativeWalkingCompanion`
 
+### Farmhouse Exception
+The Farmhouse map is the exception to the rule, in that you must set the **front** tile property instead of the **back** tile property. This exception is only applicable to the Farmhouse and is required due to how the game loads in the farmhouse.
+
 ## Using Tiled
 The back tile's custom property can be set via [Tiled](https://www.mapeditor.org/), like so:
 ![](https://github.com/Floogen/CustomCompanions/blob/3676401620b9d3f232a1e7c09757c55a1e988b0c/CustomCompanions/docs/images/tiled_example.PNG)
