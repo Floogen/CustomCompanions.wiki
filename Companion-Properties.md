@@ -21,8 +21,9 @@ Property | Required | Description | Default
 `ChanceForHalting` | `false` | Determines the chance of halting / pausing movement while moving.<sup>[4](#mapBasedOnly)</sup> | `1.0`
 `MinHaltTime` | `false` | Minimum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `2000`
 `MaxHaltTime` | `false` | Maximum amount of milliseconds to wait after halting.<sup>[4](#mapBasedOnly)</sup> | `10000`
-`InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | `""`
-`Portrait` | `false` | Displays a portrait if `InspectionDialogue` is used.<sup>[4](#mapBasedOnly)</sup><br/>Requires a `portrait.png` file under the companion folder. <br/>See [Portrait](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#portrait-properties) for more details. | `"N/A`
+`InspectionDialogue` | `false` | Displays the given string when interacting with a map-based spawn. <sup>[4](#mapBasedOnly)</sup></br><br/>This property is ignored if `DialogueSequence` is given, unless the given sequence has no valid texts. | `""`
+`DialogueSequence` | `false` | Displays a string from the given list (in sequential order) when interacting with a map-based spawn <sup>[4](#mapBasedOnly)</sup> | `""`
+`Portrait` | `false` | Displays a portrait if `InspectionDialogue` or `DialogueSequence` is used.<sup>[4](#mapBasedOnly)</sup><br/>Requires a `portrait.png` file under the companion folder. <br/>See [Portrait](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#portrait-properties) for more details. | `"N/A`
 `OverheadTextCheckInterval` | `false` | Amount of milliseconds before attempting to display overhead text <sup>[4](#mapBasedOnly)</sup><br/> | `5000`
 `OverheadTextChance ` | `false` | Chance of text appearing overhead after reaching the `OverheadTextCheckInterval` <sup>[4](#mapBasedOnly)</sup><br/> | `0.5`
 `OverheadTexts ` | `false` | List of overhead texts to display over the companion <sup>[4](#mapBasedOnly)</sup><br/> See [Overhead Texts](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#overhead-texts) | `N/A`
@@ -334,7 +335,34 @@ Additionally, the `Portrait` property requires a `portrait.png` file under the c
         └── portrait.png
 ```
 
-Note: The `Portrait` property only works if `InspectionDialogue` is set on the companion.
+Note: The `Portrait` property only works if `InspectionDialogue` or `DialogueSequence` is set on the companion.
+
+# Dialogue Sequence
+The `DialogueSequence` property accepts a list of DialogueSequence objects, which themselves contains several parameters.
+
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Text` | `true` | Text to display. This property [supports translations](https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations#using-i18n) | `""`
+`DisplayOnce` | `false` | If `true`, then the `Text` will only be displayed once | `false`
+`PortraitIndex` | `false` | If `Portrait` is defined and this property is given, the companion's `Portrait.FrameIndex` will be overriden. | `-1`
+
+Example:
+```jsonc
+"DialogueSequence": [
+  {
+    "Text": "Hello there!"
+  },
+  {
+    "Text": "You should only see this text once.",
+    "DisplayOnce": true,
+    "PortraitIndex": 3
+  },
+  {
+    "Text": "Leaves from the vine, falling so slow...",
+    "PortraitIndex": 2
+  }
+]
+```
 
 # Overhead Texts
 The `OverheadTexts` property accepts a list of Overhead objects, which themselves contains several parameters.
