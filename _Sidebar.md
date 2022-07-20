@@ -24,6 +24,7 @@
   * [Sounds Property][sounds]
   * [Shadow Property][shadow]
   * [Portrait Property][portrait]
+  * [Dialogue Sequence Property][dialogue-sequence]
   * [Overhead Texts][overhead-texts]
   * [Update Properties][update-properties]
 * [Frequently Asked Questions][faq]
@@ -47,6 +48,7 @@
 [shadow]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#shadow-properties
 [portrait]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#portrait-properties
 [overhead-texts]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#overhead-texts
+[dialogue-sequence]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#dialogue-sequence
 [update-properties]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#update-properties
 [properties]: https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties
 [faq]: https://github.com/Floogen/CustomCompanions/wiki/FAQ
