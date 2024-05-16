@@ -23,7 +23,7 @@ Within the `content.json` file that looks like this:
         "PeacefulEnd.ContentPatcherForCustomCompanions_ExampleContentPatcherRing": {
           "Name": "PeacefulEnd.ContentPatcherForCustomCompanions_ExampleContentPatcherRing",
           "DisplayName": "Example Custom Companion Ring",
-          "Description": "An example ring for Custom Companions",
+          "Description": "An example ring for Custom Companions.",
           "Type": "Ring",
           "Category": 0,
           "Price": 0,
