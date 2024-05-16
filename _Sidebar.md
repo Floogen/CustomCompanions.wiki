@@ -7,6 +7,7 @@
 # Spawning
 * [Spawning a Companion via Map Tile][tile]
 * [Spawning a Companion via JA Rings][rings]
+* [Spawning a Companion via Content Patcher Rings][content_patcher_rings]
 
 # SMAPI Commands
 * [Spawning a Companion][smapi_spawn]
@@ -34,6 +35,7 @@
 [content_patcher]: https://github.com/Floogen/CustomCompanions/wiki/Content-Patcher-Integration
 [translations]: https://github.com/Floogen/CustomCompanions/wiki/Adding-Translations
 [rings]: https://github.com/Floogen/CustomCompanions/wiki/Creating-an-Advanced-Content-Pack#linking-companions-to-rings
+[content_patcher_rings]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Content-Patcher-Rings
 [tile]: https://github.com/Floogen/CustomCompanions/wiki/Spawning-a-Companion-via-Map-Tile
 [smapi_spawn]: https://github.com/Floogen/CustomCompanions/wiki/SMAPI-Commands#spawning
 [smapi_reload]: https://github.com/Floogen/CustomCompanions/wiki/SMAPI-Commands#reloading
